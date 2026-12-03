@@ -1,0 +1,1605 @@
+<!-- eCaf - Kahvihuoneet -->
+<!DOCTYPE html><html lang="fi"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary": "#002552", "on-secondary-container": "#78572c", "on-error": "#ffffff", "on-secondary-fixed-variant": "#5f4118", "primary-container": "#103b73", "tertiary-fixed": "#f6ded2", "background": "#fcf9f3", "error": "#ba1a1a", "secondary-fixed-dim": "#ebbf8b", "on-secondary-fixed": "#2a1700", "surface": "#fcf9f3", "surface-container-low": "#f6f3ed", "on-tertiary": "#ffffff", "on-background": "#1c1c18", "error-container": "#ffdad6", "on-surface": "#1c1c18", "inverse-surface": "#31312d", "on-primary-fixed-variant": "#20467f", "outline": "#737781", "tertiary": "#31231c", "on-tertiary-fixed-variant": "#54433b", "secondary": "#79582d", "inverse-on-surface": "#f3f0ea", "outline-variant": "#c3c6d1", "tertiary-container": "#483931", "primary-fixed": "#d7e3ff", "surface-container-lowest": "#ffffff", "surface-bright": "#fcf9f3", "tertiary-fixed-dim": "#d9c2b6", "secondary-fixed": "#ffddb7", "surface-variant": "#e5e2dc", "primary-fixed-dim": "#aac7ff", "on-primary-container": "#84a7e6", "surface-container-high": "#ebe8e2", "on-secondary": "#ffffff", "surface-dim": "#dcdad4", "surface-container": "#f0eee8", "secondary-container": "#fdcf9a", "on-tertiary-container": "#b8a297", "on-primary": "#ffffff", "surface-tint": "#3b5e98", "on-error-container": "#93000a", "inverse-primary": "#aac7ff", "on-primary-fixed": "#001b3e", "on-surface-variant": "#434750", "surface-container-highest": "#e5e2dc", "on-tertiary-fixed": "#251912" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin": "1rem", "space-xl": "2.25rem", "space-sm": "0.5rem", "margin-tablet": "1.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "margin-desktop": "2.5rem", "gutter": "1rem", "gutter-desktop": "1.5rem" }, "fontFamily": { "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "700" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-xl-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "800" }], "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "headline-xl": ["40px", { "lineHeight": "48px", "fontWeight": "800" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fcf9f3;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(64,49,41,0.06)]"><div class="h-28 px-margin flex flex-col justify-between py-space-xs"><div class="flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="imresizer-resize-logo-png.jpg" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1Uv3hPmV4rwVwttTtrRDGYFjlETyMTezpK2_SKzwOtxKPHWkn34UzqPRuql1_Wl5z4jpb9op5gkxTx02A4xCbqDMNEOyNKzPD__zQ2OGgNqTctG6rX7gaiM7q2HbxHqtZr3wPmv_ajzdZ7FUyP82-luha2NHgnR-qXB7vZjbdxdKGco79TINHXMqVslhQYoH52LjIyOB8TZp9auzT6W8kFoouoyLETueS8-1Hqtuild4eoA9AnkiqaCPcqlD15zCDN4xrPM6-WwaQ"><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-title-md text-title-md text-primary tracking-tight font-bold">eCaf</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Virtuaalitauko</span></div><div class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant truncate max-w-[170px]">Matti M. (UniID Zoom SSO)</span></div></div></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 bg-secondary-fixed/50 px-2.5 py-1 rounded-full text-secondary"><span class="material-symbols-outlined text-[16px]">coffee</span><span class="font-label-sm text-label-sm font-bold text-on-secondary-fixed">11:45</span></div><a href="#{{DATA:SCREEN:SCREEN_2}}" data-nav="{{DATA:SCREEN:SCREEN_2}}" aria-label="Käyttäjä ja asetukset - Palaa aloitukseen" title="Asetukset ja kirjautuminen" class="w-8 h-8 rounded-full bg-primary hover:bg-primary-container transition-all flex items-center justify-center shrink-0 shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">manage_accounts</span></a></div></div><div class="flex items-center justify-between px-space-xs pb-1"><h1 class="font-headline-md text-headline-md text-primary font-bold">Kahvila</h1><div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-secondary">schedule</span><span class="">Taukoa jäljellä</span></div></div></div></header><main class="flex flex-col relative w-full pt-28 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin space-y-space-md">
+<!-- Opiskelijan Tervetuloa- & Luentotauko-banneri -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="relative shrink-0">
+<div class="w-12 h-12 rounded-full overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Warm portrait photograph of a Finnish university student Sara with soft natural window lighting, cozy knit sweater, gentle smile in a serene modern university library setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdGweIlsRyWA6n1OEDYL9bW2aigWxM00MiCKIrJw75ANZn8KDUIhvU5-QlmAh5LLj_jQEcj7q3_LNqFHQI5kzoyTJ1kJY9ZT-1Na0L_LWTGe80s_PEkvJxi6rIyGOQLv5583vBQE3ZBxzjQLAJ4_Ol259mJyvgGnZAtIrDpAgK-qFbbvzSxWlelUTi_XcJaKBqI8AWfSbDtnJYwXeEbtADvfOGRJqbm1tFytckZ5vfQXiG5hC7WPl3">
+</div>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-emerald-600 ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-title-md text-title-md text-primary font-bold">Tervetuloa tauolle, Sara!</span>
+<a href="#{{DATA:SCREEN:SCREEN_2}}" data-nav="{{DATA:SCREEN:SCREEN_2}}" class="bg-secondary-fixed/50 hover:bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full inline-flex items-center gap-1 transition-colors" title="Vaihda istuntoa tai tilaa"><span class="">Haka / Zoom SSO</span><span class="material-symbols-outlined text-[12px]">arrow_back</span></a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">sara.m@yliopisto.fi</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0"><a href="#{{DATA:SCREEN:SCREEN_2}}" data-nav="{{DATA:SCREEN:SCREEN_2}}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high text-secondary font-label-sm text-label-sm transition-colors shadow-sm" title="Palaa aloitussivulle tai muokkaa asetuksia"><span class="material-symbols-outlined text-[16px]">tune</span><span class="hidden sm:inline">Asetukset</span></a><div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center shrink-0 text-secondary"><span class="material-symbols-outlined text-[20px]">notifications_none</span></div></div>
+</div>
+<!-- Aktiivinen taukolaskuri & tilastorivi -->
+<div class="bg-secondary-fixed/30 rounded-xl p-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm animate-pulse">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-primary font-bold">Zoom-luentotauko käynnissä</span>
+<span class="font-label-sm text-label-sm bg-secondary-container text-on-secondary-container px-1.5 py-0.5 rounded-full font-bold">12 min jäljellä</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Luento: Johdatus tilastotieteeseen</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 self-end sm:self-center bg-surface-container-lowest/80 px-2.5 py-1 rounded-full text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">groups</span>
+<span class="font-label-sm text-label-sm font-bold">48 opiskelijaa linjoilla ☕</span>
+</div>
+</div>
+</div>
+<!-- Teemavalitsin & Pikaohje -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex flex-col">
+<h2 class="font-title-md text-title-md text-primary font-bold tracking-tight">Kahvipöydät &amp; aiheet</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Valitse vapaa tuoli ja hyppää jutteluun (max 20 hlö / huone)</p>
+</div>
+<div class="flex items-center gap-1 bg-surface-container px-2.5 py-1 rounded-full text-secondary shrink-0">
+<span class="material-symbols-outlined text-[16px]">local_cafe</span>
+<span class="font-label-sm text-label-sm font-bold">8 huonetta auki</span>
+</div>
+</div>
+<!-- Huonelista (8 Huonetta) -->
+<div class="grid grid-cols-1 gap-space-md">
+<!-- 1. Opiskelu & tenttipaniikki -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[26px]">menu_book</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold">Opiskelu &amp; tenttipaniikki</span>
+<span class="bg-emerald-100 text-emerald-900 font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Tilaa (16/20)
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">"Tsemppiä loppurutistukseen ja esseevinkit"</p>
+</div>
+</div>
+</div>
+<!-- Tunnelma ja osallistujakuvat -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2 overflow-hidden">
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Student attending virtual coffee break relaxed in university common room warm interior lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg7IHGZHGrvZidskB5bEgZ9bWvmlib_TU_-U2GaZ8PhkwVOQ-2l2h9B6QVm6KEMKo5TyuX_ywnj4mgHMfTywClIBS5Ngvda3tYDvzy_H4AiEZQd0lcK7-HW_JwzeMuiIZgWqKsNGCPO6dsRfzMcD7n12ANTd0rpBIRd7JvkODMmUhIKngpazofKNJK8b6wYd_2XaAepoh78vI_MAWWTnskTn03Ft0vz0tZc9tLuFDMIPoa0vx3j0lh">
+</div>
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Portrait of smiling young Nordic college student with headphones holding a coffee mug" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7b38cFbcupC3J5qqqqMQGnFGtqw34hKwmnUSTrropp1JTLHcifXiZ-Gns530XYDb3xKvuyKydgaY5hoElw2WGTfrDJi7ohZucVtp0vSF1tZb8PeB-8ZyIHhRvd0NW9a-_kjg-_tbLeN5R6wACSGC5cPTdF0czjeCiSoi_NNbSf3uudiXE1OEAIQXK2ZYdBvRem-ZdXzbiB4kfHTmeADlCxt7oiv9PKBePHb9Qvns2tf-R0Kz66XDd">
+</div>
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Finnish student with cozy winter scarf smiling during an online university seminar break" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDobE-0LwOnahWzK27R9MRsZW3NbiAxnLQEjivPW5tKqhrPBjGBJUjBOwEuUb3x7J6Iov5WzsVfEzddrcpuA9J7579CzhWDK99j-FkKlFgu1SP7-fVnCbD7V80wkssBwklF5JevjulOJ3ar_O5VrCSD8LLSEDxzQiMEUWAi2sWxFvUdlOnN9nhxLzn2dABHXoeukJWjUWpgS8ZIu_FGGur6Lul_GAnVjEx7uYcW9cuKeocmnE8VIWh7">
+</div>
+<div class="h-7 px-2 rounded-full bg-surface-container flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant font-bold shadow-sm">
+            +13
+          </div>
+</div>
+<button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-4 py-2.5 rounded-xl shadow-sm flex items-center gap-1.5 transition-colors shrink-0">
+<span class="">Liity pöytään</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 2. Hyvinvointi & palautuminen -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[26px]">self_improvement</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold">Hyvinvointi &amp; palautuminen</span>
+<span class="bg-emerald-100 text-emerald-900 font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Tilaa (8/20)
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">"Rentoutushetki ja kahvikuppi"</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2 overflow-hidden">
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Student enjoying herbal tea peacefully next to a window plant cozy Nordic ambiance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtTttdKku97rjEFWsa5SrNTNOkZlzRCGcLGKYz2PJdbKkW2-wU8kA8TJl8ZThsSku8iRiLmLUiXs8UuYUcRyotrM807OOdhDF_Vw67kU-75fSrejldwiQsv0UZW44Wn4uzYAmGcgXF67YqqTPxwYt_Id-l_6fBp31bfYFUgGUIjYsiMx6CIENQzcK03GswTndAPf0OLqKlqYft7bkWZ6UIFucRWxAcE8PrUdJK0oNuQ1rVGe40N59M">
+</div>
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Male university student stretching shoulders gently during study break in natural sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtexP_GwaBzZRfU15PxK9EUU44QBWi2qmfUBdX5-r-wp97pg_Fmo0L55BX5C0LViv1hjSXXGMzC34wom137u2Xw2FRexrt17BUbeEyYnDE3nuQD41bOH-cnlezjjPOqjibfmabmtTmlHIKT5vO0kwOXVrN9wWOtvEjKobRaoy4pcq9Zkm-NtwDu1EB3xwyK1jGrOlTTwPqXB89GlG_Taf4gbXPc0Evl1E8HZlETUNx-rEU81xJeBLL">
+</div>
+<div class="h-7 px-2 rounded-full bg-surface-container flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant font-bold shadow-sm">
+            +6
+          </div>
+</div>
+<button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-4 py-2.5 rounded-xl shadow-sm flex items-center gap-1.5 transition-colors shrink-0">
+<span class="">Liity pöytään</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 3. Pelaaminen & esports (Melkein täysi) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[26px]">sports_esports</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold">Pelaaminen &amp; esports</span>
+<span class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Melkein täysi! (19/20)
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">"Steam, Nintendo &amp; viikonloppupelit"</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2 overflow-hidden">
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Gamer student with gaming headset laughing during break in university dorm room warm ambient backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVSYKt8qYRI3vwB8U_IxG2pF0183weLVlvTCAMkuPvuxXDLWLIHgiPp8fsdm1sUsk7b3dKpLESBDHrv78hWCnwUxf-BcgtwvTRm0b90lmmfGMIhHJMUhNk35PXCicSBt7q2O2-JQdrTuzKxkVf7MkujCjlWgh8vQ8EWw0qFrJCnVX6oXHQrj8jjJVR0DqL6WgKljn_LWPR3hm3pM7k5AUNq-MYrc31tjZ8Pb1YrFWnBQM7OGYZngUO">
+</div>
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Student holding handheld gaming console smiling happily during university lounge break" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfzUbPP9QOF1_cfXUeof1jqAfahHIoZSYq3IxGbP9CeQw2NF2HRVG8DGXuYLxFgvWOf5t9tgZJQptvlOZGyjExAkQVNtyHpPMikLhQqXX_M0ylvtZDDlc7jDcb3hXw5ecigr2q5nuuzg0nxayQfUjLtmXLncoZX-DYKWb5eIvZVEycFXFHcCZoMb1eQUdnIbhwlJgCpFC85Djsc2dgUD-eGgKe9xrzrKB5CLX9VqPb1H4fkng9jAR8">
+</div>
+<div class="h-7 px-2 rounded-full bg-surface-container flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant font-bold shadow-sm">
+            +17
+          </div>
+</div>
+<button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-4 py-2.5 rounded-xl shadow-sm flex items-center gap-1.5 transition-colors shrink-0">
+<span class="">Liity pöytään</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 4. Urheilu & ulkoilu -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[26px]">directions_run</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold">Urheilu &amp; ulkoilu</span>
+<span class="bg-emerald-100 text-emerald-900 font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Tilaa (6/20)
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">"Kevätlenkit ja kuntosalitreenit"</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2 overflow-hidden">
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Athletic student drinking water with sports bottle in university campus gym setting warm sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAy35q2YMujQB-oqGMgtx7fPeICXOa5q7_J2565olPTeoDCx4W5hz3KI1UEgFCklfIAMGiodOSoeMSA2rFF9iTAF6v6rkbhfCb_xzb_ZwSmIYKZnR-mryuYWqoPXziULbEJOaww1Ju6DA9Mrl0QrwK0302dyYWjr5sKngAW-B_Raw59adHAFMpHREj7eNbaAV0nonUR9Lt341Y7bDCmo69tVO_LjmcEu4-0-PVmJtuNLO3Yt0k0_jO">
+</div>
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Active college student in sportswear outdoors in spring park pine trees background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcsLthp1vn1zML5TqtYTGS3zAjloVUhDDx75qK0WzgWHWJ-qEPbpWtX-rdVzufvz0EkjM4g194tQxJwrIlVecN-UsFkemya-xvyZ_M7AQgKaB_IxwbwPfdUKU0bHCbkiHPczkA7jNChJgrKunkOEfpRH0T5GGQRHvuW5oJESelXISEX88p3CTWjfwGyvFJBlekdvrNpEeleV9va_Cg3golHMunJOQsmyj5JCb_iff0Ekup-pv_QmTl">
+</div>
+<div class="h-7 px-2 rounded-full bg-surface-container flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant font-bold shadow-sm">
+            +4
+          </div>
+</div>
+<button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-4 py-2.5 rounded-xl shadow-sm flex items-center gap-1.5 transition-colors shrink-0">
+<span class="">Liity pöytään</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 5. Vapaa aihe & hengailu (Melkein täysi) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed-dim flex items-center justify-center text-on-secondary-fixed shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[26px]">chat</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold">Vapaa aihe &amp; hengailu</span>
+<span class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Melkein täysi! (18/20)
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">"Yleistä jutustelua ja kuulumisten vaihtoa"</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2 overflow-hidden">
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Two students casually chatting over porcelain coffee mugs in modern wooden cafe warm tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa8lE4dOyBS19shGule-RFiBxvRFZsls5LfGly6f7x0ytg-1KWUjEExoFbh4mVm9PNf7mdRTgByFFeFiujDgNgPiPIRx84AsgajLiNrxOVI_vmMRKdvsejIGM6-Fs77uNbj-DbVkREiEOlAigjuckOdCZBN-s-Y2IZkt-ojZl_PAC-53erebhMKT31n6ejRDwpZOWZGk_Zvd3TFbSoaxJU3YucjvRuOkQi_wLd86c0P-UsEay-EFvM">
+</div>
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Warm smiling Finnish student laughing during an informal group conversation with notebook open" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnrH-6MO-h1HSNGLhn0zxx1MLUcV6df1DHz0uxhfhJPWFdewcxcJWoibTXKl9XpqIBOuzcfUHQX_Yfb_uP5q3GZEnAc1le2WGfsSnLjEVDZi1ffOt1hAiP9jjdh4AJyOIOvBTAuLOMATRXFUL4WwCgsOpOYFe5jg9PD87jlAUFXmK-8KQgC6LQNK1DF4ZEBriffChkkmFZWG0iTiXt2nSWnMfaucxp7hZW8bjNuLyiIfZ_A8glnwAD">
+</div>
+<div class="h-7 px-2 rounded-full bg-surface-container flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant font-bold shadow-sm">
+            +16
+          </div>
+</div>
+<button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-4 py-2.5 rounded-xl shadow-sm flex items-center gap-1.5 transition-colors shrink-0">
+<span class="">Liity pöytään</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 6. Tuutorointi & opintoneuvonta -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed-dim flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[26px]">school</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold">Tuutorointi &amp; opintoneuvonta</span>
+<span class="bg-emerald-100 text-emerald-900 font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Tilaa (4/20)
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">"Kysy kokeneemmilta opiskelijoilta vinkkejä"</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2 overflow-hidden">
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Senior student tutor explaining study concept on laptop kindly in bright Scandinavian university room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq_GCxTso9r8T7e-Xzu-HrwJEqD2pmJxdahxlr4HbCvoPjPn_7EbJJKdzFSkNWeXxVbBKUJR1HTvDWhuBMcUjdfEWcTBjRSqKXsaaXK-GtD20R8GM03FNhFu0U39d_1dZVaO4CVLdnc113v2i4jP-yeYuowZjHH9chodqs9h1XfqAOdeIb4MtlAxmIoR8llBiO8sEQUB_CUtBDh9vZRetmi4apaoFmDFnmDrdi2ZZ7UyK28JZDBm8M">
+</div>
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Young student listening attentively with glasses and cozy knit cardigan warm atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4hhqEMl9GDDEGeXcfiowTl1nU9W5zcP6_Fs6poBTXkFunVdn3GA6RuF9y7y2hF2ypfoc-nyS5gXHylGOdFr9waVgXAcJR0k0MeWvsRO-Rd4_F36koBYkxLybBgVFz-n9nMg2jNeBo7BTMkD1kfLb1CDkT3ylPaZZ7ZZXn5VQ1SxLF1kQh1EDoHd3WaxrqgOoFBaVPg0hIXZRpikj05K_5RTZppmgz9VKF-hE39Ztn9I86BhD0yy3-">
+</div>
+<div class="h-7 px-2 rounded-full bg-surface-container flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant font-bold shadow-sm">
+            +2
+          </div>
+</div>
+<button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-4 py-2.5 rounded-xl shadow-sm flex items-center gap-1.5 transition-colors shrink-0">
+<span class="">Liity pöytään</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 7. Kulttuuri, leffat & sarjat -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed-dim flex items-center justify-center text-on-tertiary-fixed shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[26px]">movie</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold">Kulttuuri, leffat &amp; sarjat</span>
+<span class="bg-emerald-100 text-emerald-900 font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Tilaa (11/20)
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">"Viikon leffa- ja kirjasuositukset"</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2 overflow-hidden">
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Student reader sitting in armchair with cup of coffee and paperback novel cozy university nook" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACJYclj3fJYhODGEHrS8VD91LFGPhHl3P2fXrZohq4UIkQznkDXjFuII6KrfWzc5AFMGLT-c16qmEIDWz5VCDzsJYbF12kLhjQvVSMXH9MbwE_CNaOgxO70fTBn-zCmDJrtsgyDJMUSpjmIXv8915FbwAKcxQE4hgYbzeQVTf8BGTdXBDYHxBSoyv1dAbZh0CJOD_PkCKijgdj9W_Z_eOqc9xC7oeoy3AT645cFmR2USdwV2K3UtcV">
+</div>
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Creative media student smiling in art university workshop warm golden hour lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiroe6039XY8OTVwQ8840v7-ltdLkuSWIyt2Kjf_FUfNjfcuHam3a-yK4HsBjTAxTdwFHehR2HYTcfDcap-UC54k_VP46RqfDm5fitzD2aYJa7ekfMxdEFHOyG-qwfqrHBc6hAj3-kB8Ej-rhWWpgLY2hBRDItwEAgqk2vMO6146TZZGF0uNtksfJMGhATK4xDU0zBjc77_XZeJQWsSfTSLFbkbPkk-JA6DwWTP-S4hTN2VXQJy7Za">
+</div>
+<div class="h-7 px-2 rounded-full bg-surface-container flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant font-bold shadow-sm">
+            +9
+          </div>
+</div>
+<button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-4 py-2.5 rounded-xl shadow-sm flex items-center gap-1.5 transition-colors shrink-0">
+<span class="">Liity pöytään</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 8. Perhe & arjen pyöritys -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all flex flex-col justify-between space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[26px]">family_restroom</span>
+</div>
+<div class="min-w-0 space-y-0.5">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold">Perhe &amp; arjen pyöritys</span>
+<span class="bg-emerald-100 text-emerald-900 font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Tilaa (5/20)
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">"Opiskelu ja perhe-elämän tasapaino"</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-2 overflow-hidden">
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Parent student studying in cozy kitchen table with coffee and warm family atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9JgnhqWmitkc9ZLPItvY561nl-9YLbbYjQXei0Eky6CPEYAp9K8vHlE6yHvh0w4KKpz1VOyYv4bQEH-lQwbjQwzcAAitBNHPXXDYECczewHvggjTcJZi8sHK7V3J6uAmTqg0g6lZzQBORjfJm7hV4LtzzJLYOeeuSpDTC0vn7fMlMTm6Une2LivXHvmJspRC_Jnf5q622ZBspEA3zsy6LZ_eA_cCr_c4LhtAKrYSK4zn_OicsPwjB">
+</div>
+<div class="inline-block h-7 w-7 rounded-full overflow-hidden shadow-sm">
+<img class="h-full w-full object-cover" data-alt="Student smiling warmly beside kitchen counter with fresh pastries and coffee mug" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9m2KW4aZD7cc-jd0RmUzYHvhXzAhpABxD0Yu9_lVmzDd7B2UAy_Dyt85zuXDqOq02x4-NnwfrnolLvgVcRcAyON4S9mYnVWLNqL9vwj1qVkOgWt58oW52gK-FpNdru5ZanJ3Vx5fYdz88nl3KMpWPquQyBmmRFlNcCPfQcy6JExGAXBFO5fDFGJeFxKPnGZpR9q2o1ZUD07iNFmK3oLNiwslUvndww_KAY9rMtU_jGrWcvwso5sdm">
+</div>
+<div class="h-7 px-2 rounded-full bg-surface-container flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant font-bold shadow-sm">
+            +3
+          </div>
+</div>
+<button class="bg-primary-container text-on-primary hover:bg-primary font-label-md text-label-md px-4 py-2.5 rounded-xl shadow-sm flex items-center gap-1.5 transition-colors shrink-0">
+<span class="">Liity pöytään</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Pikatoiminto: Oma minipöytä / vapaa pöytä -->
+<div class="bg-secondary-fixed/20 rounded-xl p-space-md flex items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shrink-0">
+<span class="material-symbols-outlined text-[22px]">add_circle</span>
+</div>
+<div class="min-w-0">
+<h4 class="font-label-lg text-label-lg text-primary font-bold">Puuttuuko oma lempiaiheesi?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Perusta vapaamuotoinen minipöytä opiskelukavereille.</p>
+</div>
+</div>
+<button class="bg-surface-container-lowest text-primary hover:bg-surface-container font-label-md text-label-md px-3.5 py-2 rounded-xl shadow-sm shrink-0 transition-colors">
+      Avaa pöytä
+    </button>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(64,49,41,0.05)]" data-active-classes="text-primary-container font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] transition-colors text-primary-container font-bold" data-path="kahvila" href="#"><span class="material-symbols-outlined text-[22px]">coffee</span><span class="font-label-sm text-label-sm mt-0.5">Kahvila</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="poyta" href="#"><span class="material-symbols-outlined text-[22px]">forum</span><span class="font-label-sm text-label-sm mt-0.5">Pöytä</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="minipoydat" href="#"><span class="material-symbols-outlined text-[22px]">groups</span><span class="font-label-sm text-label-sm mt-0.5">Minipöydät</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="aktiviteetit" href="#"><span class="material-symbols-outlined text-[22px]">extension</span><span class="font-label-sm text-label-sm mt-0.5">Aktiviteetit</span></a></div></nav>
+
+</body></html>
+
+<!-- eCaf - Ryhmäkeskustelu -->
+<!DOCTYPE html>
+
+<html lang="fi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary": "#002552", "on-secondary-container": "#78572c", "on-error": "#ffffff", "on-secondary-fixed-variant": "#5f4118", "primary-container": "#103b73", "tertiary-fixed": "#f6ded2", "background": "#fcf9f3", "error": "#ba1a1a", "secondary-fixed-dim": "#ebbf8b", "on-secondary-fixed": "#2a1700", "surface": "#fcf9f3", "surface-container-low": "#f6f3ed", "on-tertiary": "#ffffff", "on-background": "#1c1c18", "error-container": "#ffdad6", "on-surface": "#1c1c18", "inverse-surface": "#31312d", "on-primary-fixed-variant": "#20467f", "outline": "#737781", "tertiary": "#31231c", "on-tertiary-fixed-variant": "#54433b", "secondary": "#79582d", "inverse-on-surface": "#f3f0ea", "outline-variant": "#c3c6d1", "tertiary-container": "#483931", "primary-fixed": "#d7e3ff", "surface-container-lowest": "#ffffff", "surface-bright": "#fcf9f3", "tertiary-fixed-dim": "#d9c2b6", "secondary-fixed": "#ffddb7", "surface-variant": "#e5e2dc", "primary-fixed-dim": "#aac7ff", "on-primary-container": "#84a7e6", "surface-container-high": "#ebe8e2", "on-secondary": "#ffffff", "surface-dim": "#dcdad4", "surface-container": "#f0eee8", "secondary-container": "#fdcf9a", "on-tertiary-container": "#b8a297", "on-primary": "#ffffff", "surface-tint": "#3b5e98", "on-error-container": "#93000a", "inverse-primary": "#aac7ff", "on-primary-fixed": "#001b3e", "on-surface-variant": "#434750", "surface-container-highest": "#e5e2dc", "on-tertiary-fixed": "#251912" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin": "1rem", "space-xl": "2.25rem", "space-sm": "0.5rem", "margin-tablet": "1.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "margin-desktop": "2.5rem", "gutter": "1rem", "gutter-desktop": "1.5rem" }, "fontFamily": { "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "700" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-xl-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "800" }], "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "headline-xl": ["40px", { "lineHeight": "48px", "fontWeight": "800" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fcf9f3;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(64,49,41,0.06)]"><div class="h-28 px-margin flex flex-col justify-between py-space-xs"><div class="flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="imresizer-resize-logo-png.jpg" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1Uv3hPmV4rwVwttTtrRDGYFjlETyMTezpK2_SKzwOtxKPHWkn34UzqPRuql1_Wl5z4jpb9op5gkxTx02A4xCbqDMNEOyNKzPD__zQ2OGgNqTctG6rX7gaiM7q2HbxHqtZr3wPmv_ajzdZ7FUyP82-luha2NHgnR-qXB7vZjbdxdKGco79TINHXMqVslhQYoH52LjIyOB8TZp9auzT6W8kFoouoyLETueS8-1Hqtuild4eoA9AnkiqaCPcqlD15zCDN4xrPM6-WwaQ"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-title-md text-title-md text-primary tracking-tight font-bold">eCaf</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Virtuaalitauko</span></div><div class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant truncate max-w-[170px]">Matti M. (UniID Zoom SSO)</span></div></div></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 bg-secondary-fixed/50 px-2.5 py-1 rounded-full text-secondary"><span class="material-symbols-outlined text-[16px]">coffee</span><span class="font-label-sm text-label-sm font-bold text-on-secondary-fixed">11:45</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="flex items-center justify-between px-space-xs pb-1"><h1 class="font-headline-md text-headline-md text-primary font-bold">Pöytä</h1><div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-secondary">schedule</span><span>Taukoa jäljellä</span></div></div></div></header><main class="flex flex-col relative w-full pt-28 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="px-margin flex flex-col gap-space-sm pt-space-xs pb-space-lg">
+<!-- Top Action & Navigation Strip -->
+<div class="flex items-center justify-between gap-space-sm">
+<button class="flex items-center gap-1 text-primary-container font-label-md text-label-md px-3 py-1.5 rounded-full bg-surface-container-high transition-transform active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Palaa huonelistaan</span>
+</button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md shadow-sm transition-transform active:scale-95" id="joinMicroTableBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">mic</span>
+<span class="truncate">Siirry mikropöytään (2-4 hlö)</span>
+</button>
+</div>
+<!-- Active Room Hero Banner -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="text-[22px]">🧘</span>
+<span class="font-headline-md text-headline-md text-primary font-bold">Hyvinvointi &amp; palautuminen</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+            14/20 pöydässä
+          </span>
+</div>
+<!-- Zoom Break Countdown Tracker -->
+<div class="mt-1 bg-surface-container-low rounded-lg p-2.5 flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">timer</span>
+<span class="font-label-md text-label-md">Taukoa jäljellä:</span>
+<span class="font-label-md text-label-md text-primary-container font-extrabold tracking-wide" id="countdownDisplay">08:34 min</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Paluu pääluennolle lähestyy</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full w-[62%] transition-all duration-1000" id="breakProgressBar"></div>
+</div>
+</div>
+<!-- Icebreaker Card with Warm Coffee Visual Motif -->
+<div class="mt-1 flex items-start gap-3 p-3 rounded-lg bg-surface-container">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0 text-on-secondary-container">
+<span class="material-symbols-outlined text-[22px]">coffee</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Päivän jäänmurtaja</span>
+<p class="font-title-md text-title-md text-on-surface leading-tight mt-0.5">
+              ☕ Mikä auttaa sinua parhaiten nollaamaan pään luentojen välissä?
+            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Participants Quick Glance (Horizontal Scroll) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Kahvittelijat linjoilla</span>
+<span class="font-label-sm text-label-sm text-primary-container">Zoom SSO todennettu</span>
+</div>
+<div class="flex items-center gap-3 overflow-x-auto py-1 px-1 -mx-margin px-margin no-scrollbar">
+<!-- Sara (User) -->
+<div class="flex flex-col items-center gap-1 shrink-0 w-16 text-center">
+<div class="relative w-12 h-12 rounded-full bg-primary-container flex items-center justify-center shadow-sm">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Warm natural portrait of a Finnish student woman Sara with soft lighting, neutral cozy hoodie, gentle smile against a soft cafe background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEIX0nSyX48-Ic6cpaF0mJWQd5qoYlTZkRNotXmH3DtJ-e-3s96k7nb88CTITWKf_FTPSpKpVl7-3LxXmIMJ-SKgliB3F5EQMviYLR5zkgxCCPhxOJbR_vTe6515d-joprEs9EkeWREfKZ2KiSA1c7_gp6C055R6O9EaKqiMwR9fiyRvRM9dtNJbVxhIZydTLLz4C7_8Dg3rpcZAlakBeT5c3yfahlPS1AZvuJaYYAHO2NkOXMLC3D"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-primary truncate w-full">Sara (Sinä)</span>
+</div>
+<!-- Tuutori-Emma -->
+<div class="flex flex-col items-center gap-1 shrink-0 w-16 text-center">
+<div class="relative w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center shadow-sm">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Friendly young female university peer tutor smiling warmly with soft glasses, student lanyard visible, natural warm Nordic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWSDE45j7Zg16fV1UQcOsuCE1zjJobWzm9_zYqtbUSrqu1xJufnYMH9MKYupdWA5_fTEpo15B4ljSFPhOsCETWYkPExmgFnR0UrdyD01XkSB__Dk-T2VRNRpfrGdDaU1PZb2otCtuPlWHhxtrJax6-EkMd3SnyJEyy_eQ_JItlADKJ0E8abLHZKPyjgobeeVeNgZJ0VTxlJFdkm2KhgZ0RqG0t26uGz71T-vca8Lyj57bm-sS0ecPb"/>
+<span class="absolute -top-1 -right-1 px-1 rounded-full bg-primary text-on-primary font-label-sm text-[9px]">TUTOR</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate w-full">Tuutori-Emma</span>
+</div>
+<!-- Antti K. -->
+<div class="flex flex-col items-center gap-1 shrink-0 w-16 text-center">
+<div class="relative w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of Antti a relaxed male university student in knit sweater drinking from a ceramic mug, warm ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIYGcO0_5gNVSaI0TT6Rp8TnkQeyNwJQVfV8f9F1StP9862vmCkJM9XKTpfJhmhn6xYmlKuJI5PJ1B9fEH2dUVZ-FrvsHly_zBXzh6TBt9u3BHdQoCFkwQr4G643Jhkl5sWW9Ywhq3h9FjrHraQo54sEWUlxaMiUFVfs0ny34GjL-vSBozWR9_z9JcaRf-qC4SQ8WvPDpmQFLxRTpZXrY0Hq0VZGsjmtnCpUVCE7qGyIoqBK4JFikC"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-secondary"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate w-full">Antti K.</span>
+</div>
+<!-- Noora V. -->
+<div class="flex flex-col items-center gap-1 shrink-0 w-16 text-center">
+<div class="relative w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Smiling university student Noora with cozy scarf and headphones around neck, bright cheerful expression, soft warm indoor daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpuJoSKI1nxlA-KAiXykN74DZ_5JWYLcbByDDX1W7cbNLM2aqepm_IGDzhUHfVB8JAm33Nfbi0F5fwmCs16PI9ILssnc7iBeEMNRbJ_NGKUGAZjgEgkJXAtOzrRFW49-9FMzCSUhc_ze-EPy9th8LKS5SBCTPTRjYBX00TxFJ6IHFc8TYTfgDUqxWd2pyXYGj24xiTl_2KwQWIUXuXgV9CGX86CcoGEW7O9oTtgb8BxNBKcNwA7kIH"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-secondary"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate w-full">Noora V.</span>
+</div>
+<!-- Mikko R. -->
+<div class="flex flex-col items-center gap-1 shrink-0 w-16 text-center">
+<div class="relative w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="University student Mikko holding an eco cup, casual flannel shirt, warm soft focus background in a campus common room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPC4uLM1nsT4NUl05hN8Kcb92vojulI0sokQ2ySeCS6abLWcaj4u9dijCltPDTssY_CJoniYnYCOunCo2NH5ic97IfJZFJaoWdGkzXVc_JMgvO2awtzcB7-KLVGlIcXYnN6aHTu5jmBZIJdJy9DDhvol-gb2SPRuKcag4wY_sYs86spm4l_eF3Da97JnX1FA17bx0hWRDeQZlCvwh5NhRxplpjMXbJyJUjxhtCSbDNqrTsowdef3Qa"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-secondary"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate w-full">Mikko R.</span>
+</div>
+<!-- +9 others -->
+<div class="flex flex-col items-center gap-1 shrink-0 w-16 text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant font-label-md text-label-md">
+            +9
+          </div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate w-full">muuta</span>
+</div>
+</div>
+</div>
+<!-- Chat Messages Stream -->
+<div class="flex flex-col gap-space-sm mt-1" id="chatContainer">
+<!-- Message: Noora V. -->
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden shrink-0 mt-0.5">
+<img class="w-full h-full object-cover" data-alt="Portrait avatar of student Noora with headphones resting on her neck smiling softly in warm campus daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAETUfYkKQ1cKhUhMi7GKErGGkBOnO3EpP-k7zKGNsKG9BcO3rxUEmX8T1hlE0GOYhWocsrZKnB7dNWKW-G7PAlKl9GG7TP8_gwlnRBwaWElVahz-qmKOyUjTDSYwDcMkzNj7K_Sc2sHi3z_Pfj3_l_gBncNkOTsx2IZB98nkgEBf1lsoQmnQvc4SPltBsKudpnmTOTm1-uk2KnJyfQv2HhGxvgUnP35p2URqfkbp32nLPKNpyJB1Mg"/>
+</div>
+<div class="flex flex-col max-w-[82%]">
+<div class="flex items-baseline gap-2 mb-1">
+<span class="font-label-md text-label-md text-primary font-bold">Noora V.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14:04</span>
+</div>
+<div class="p-3 rounded-xl rounded-tl-none bg-surface-container-lowest shadow-sm text-on-surface font-body-md text-body-md">
+            Kävelen aina hetken parvekkeella ja haen uuden kupin kauramaitokahvia ☕✨
+          </div>
+</div>
+</div>
+<!-- Message: Mikko R. -->
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden shrink-0 mt-0.5">
+<img class="w-full h-full object-cover" data-alt="Portrait avatar of Mikko in casual campus clothing holding a warm cup with a friendly smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhFeX8m_XuJ2KCCR_xylwrIFeEx14WBCTJLTrzl7hco0kBQJ6C_zH2EXmSMnstyGVLhkDs_THdQPRhpyLgckdbjXWCJuoFH-I61q1AYfHaYB1qetmLC9QfwFl9ui-411JnX5A2kdd_YQZvV0zvAxxPuHPBCltY0vahTYLzM_5k-Gqhv5rqK3YsDC8I4ILlbCC6IfRXJhAciF26Gf3vba4lXZIcMmtgHejqik7VwPH_VNp_BKV35CwQ"/>
+</div>
+<div class="flex flex-col max-w-[82%]">
+<div class="flex items-baseline gap-2 mb-1">
+<span class="font-label-md text-label-md text-primary font-bold">Mikko R.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14:05</span>
+</div>
+<div class="p-3 rounded-xl rounded-tl-none bg-surface-container-lowest shadow-sm text-on-surface font-body-md text-body-md">
+            Sama täällä, ja silmien lepuutus pois näytöltä auttaa tosi paljon!
+          </div>
+</div>
+</div>
+<!-- Message: Sara M. (User message right aligned) -->
+<div class="flex items-start justify-end gap-2.5 self-end w-full">
+<div class="flex flex-col items-end max-w-[84%]">
+<div class="flex items-baseline gap-2 mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">14:06</span>
+<span class="font-label-md text-label-md text-secondary font-bold">Sara M. (Sinä)</span>
+</div>
+<div class="p-3 rounded-xl rounded-tr-none bg-primary text-on-primary shadow-sm font-body-md text-body-md">
+            Niskavenytykset tekee ihmeitä, opiskeluryhti alkaa jo pettää tänään haha.
+          </div>
+</div>
+</div>
+<!-- Message: Tuutori-Emma -->
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed overflow-hidden shrink-0 mt-0.5">
+<img class="w-full h-full object-cover" data-alt="Portrait avatar of Tuutori-Emma with warm glasses and student tutor badge smiling encouragingly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLDIDehlTmDQd6nvYf9jZU3tKm5V79lanz-lN8qtRlk3_V8wnTqUGWU3Piu1IAcBpczMtbun20xObqx231qirqREAJZVQp-OXzqWGxQ8EEXMvNjXjG6Ayb6DKJ55uHXcADmBCpTPD1VK9rPp1kPlPBIkT6OeVPhkSL1NE6PDXX7zPugC8tIRlMQs0SBKmPeISI9TGfITFARAQ_sJAojjjsllY6IBW65T74Q31f7aEnUhyTcuQ0TiDi"/>
+</div>
+<div class="flex flex-col max-w-[82%]">
+<div class="flex items-baseline gap-2 mb-1">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-primary font-bold">Tuutori-Emma</span>
+<span class="px-1.5 py-0.2 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[10px]">TUTOR</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14:06</span>
+</div>
+<div class="p-3 rounded-xl rounded-tl-none bg-surface-container-lowest shadow-sm text-on-surface font-body-md text-body-md">
+            Muistakaa juoda myös lasi vettä kahvin ohessa! 💧
+          </div>
+</div>
+</div>
+<!-- Dynamic Messages Target Container -->
+<div class="flex flex-col gap-space-sm" id="newMessagesTarget"></div>
+</div>
+<!-- Floating Reactions Quick Bar -->
+<div class="mt-2 flex flex-col gap-1.5 bg-surface-container-low p-2.5 rounded-xl">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pikareaktiot pöytään:</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold opacity-0 transition-opacity" id="reactionToast">Kupponen kohotettu!</span>
+</div>
+<div class="flex items-center justify-around gap-2">
+<button class="reaction-btn flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest shadow-sm text-[20px] transition-transform active:scale-125 hover:bg-secondary-fixed" data-emoji="☕" type="button">
+          ☕
+        </button>
+<button class="reaction-btn flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest shadow-sm text-[20px] transition-transform active:scale-125 hover:bg-secondary-fixed" data-emoji="👍" type="button">
+          👍
+        </button>
+<button class="reaction-btn flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest shadow-sm text-[20px] transition-transform active:scale-125 hover:bg-secondary-fixed" data-emoji="🧘‍♀️" type="button">
+          🧘‍♀️
+        </button>
+<button class="reaction-btn flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest shadow-sm text-[20px] transition-transform active:scale-125 hover:bg-secondary-fixed" data-emoji="❤️" type="button">
+          ❤️
+        </button>
+<button class="reaction-btn flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest shadow-sm text-[20px] transition-transform active:scale-125 hover:bg-secondary-fixed" data-emoji="✨" type="button">
+          ✨
+        </button>
+</div>
+</div>
+<!-- Message Input Bar -->
+<form class="mt-1 flex items-center gap-2 bg-surface-container-lowest p-2 rounded-xl shadow-md" id="chatForm">
+<div class="flex-1 flex items-center gap-2 px-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">chat_bubble_outline</span>
+<input autocomplete="off" class="w-full bg-transparent border-0 outline-none text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60" id="messageInput" placeholder="Kirjoita viesti opiskelukavereille..." type="text"/>
+</div>
+<button class="h-11 px-4 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 transition-transform active:scale-95 shadow-sm" type="submit">
+<span>Lähetä</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</form>
+</div>
+</div>
+<script>
+  (function initRoomInteractions() {
+    // Break Countdown Timer Logic
+    let totalSeconds = 8 * 60 + 34; // 08:34
+    const totalDuration = 15 * 60; // 15 mins full break
+    const countdownEl = document.getElementById('countdownDisplay');
+    const progressEl = document.getElementById('breakProgressBar');
+
+    const timer = setInterval(() => {
+      if (totalSeconds <= 0) {
+        clearInterval(timer);
+        if (countdownEl) countdownEl.textContent = '00:00 min';
+        if (progressEl) progressEl.style.width = '0%';
+        return;
+      }
+      totalSeconds--;
+      const mins = Math.floor(totalSeconds / 60).toString().padStart(2, '0');
+      const secs = (totalSeconds % 60).toString().padStart(2, '0');
+      if (countdownEl) {
+        countdownEl.textContent = `${mins}:${secs} min`;
+      }
+      if (progressEl) {
+        const percent = Math.max(0, Math.min(100, (totalSeconds / totalDuration) * 100));
+        progressEl.style.width = `${percent}%`;
+      }
+    }, 1000);
+
+    // Chat Message Submission
+    const chatForm = document.getElementById('chatForm');
+    const messageInput = document.getElementById('messageInput');
+    const newMessagesTarget = document.getElementById('newMessagesTarget');
+
+    if (chatForm && messageInput && newMessagesTarget) {
+      chatForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const text = messageInput.value.trim();
+        if (!text) return;
+
+        const now = new Date();
+        const timeString = `${now.getHours().toString().padStart(2, '0')}:${now.getMinutes().toString().padStart(2, '0')}`;
+
+        const msgDiv = document.createElement('div');
+        msgDiv.className = 'flex items-start justify-end gap-2.5 self-end w-full animate-fade-in';
+        msgDiv.innerHTML = `
+          <div class="flex flex-col items-end max-w-[84%]">
+            <div class="flex items-baseline gap-2 mb-1">
+              <span class="font-label-sm text-label-sm text-on-surface-variant">${timeString}</span>
+              <span class="font-label-md text-label-md text-secondary font-bold">Sara M. (Sinä)</span>
+            </div>
+            <div class="p-3 rounded-xl rounded-tr-none bg-primary text-on-primary shadow-sm font-body-md text-body-md">
+              ${text.replace(/</g, "&lt;").replace(/>/g, "&gt;")}
+            </div>
+          </div>
+        `;
+
+        newMessagesTarget.appendChild(msgDiv);
+        messageInput.value = '';
+        msgDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    }
+
+    // Reaction Feedback micro-interaction
+    const reactionButtons = document.querySelectorAll('.reaction-btn');
+    const toast = document.getElementById('reactionToast');
+
+    reactionButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const emoji = btn.getAttribute('data-emoji');
+        if (toast) {
+          toast.textContent = `${emoji} Lähetetty pöytään!`;
+          toast.classList.remove('opacity-0');
+          setTimeout(() => {
+            toast.classList.add('opacity-0');
+          }, 1800);
+        }
+      });
+    });
+
+    // Micropöytä notification mock
+    const microBtn = document.getElementById('joinMicroTableBtn');
+    if (microBtn) {
+      microBtn.addEventListener('click', () => {
+        alert('Siirrytään mikropöytään 3 (3/4 opiskelijaa linjoilla äänen kera)...');
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(64,49,41,0.05)]" data-active-classes="text-primary-container font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="kahvila" href="#"><span class="material-symbols-outlined text-[22px]">coffee</span><span class="font-label-sm text-label-sm mt-0.5">Kahvila</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="poyta" href="#"><span class="material-symbols-outlined text-[22px]">forum</span><span class="font-label-sm text-label-sm mt-0.5">Pöytä</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="minipoydat" href="#"><span class="material-symbols-outlined text-[22px]">groups</span><span class="font-label-sm text-label-sm mt-0.5">Minipöydät</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="aktiviteetit" href="#"><span class="material-symbols-outlined text-[22px]">extension</span><span class="font-label-sm text-label-sm mt-0.5">Aktiviteetit</span></a></div></nav></body></html>
+
+<!-- eCaf - Taukopelit & Aktiviteetit -->
+<!DOCTYPE html>
+
+<html lang="fi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary": "#002552", "on-secondary-container": "#78572c", "on-error": "#ffffff", "on-secondary-fixed-variant": "#5f4118", "primary-container": "#103b73", "tertiary-fixed": "#f6ded2", "background": "#fcf9f3", "error": "#ba1a1a", "secondary-fixed-dim": "#ebbf8b", "on-secondary-fixed": "#2a1700", "surface": "#fcf9f3", "surface-container-low": "#f6f3ed", "on-tertiary": "#ffffff", "on-background": "#1c1c18", "error-container": "#ffdad6", "on-surface": "#1c1c18", "inverse-surface": "#31312d", "on-primary-fixed-variant": "#20467f", "outline": "#737781", "tertiary": "#31231c", "on-tertiary-fixed-variant": "#54433b", "secondary": "#79582d", "inverse-on-surface": "#f3f0ea", "outline-variant": "#c3c6d1", "tertiary-container": "#483931", "primary-fixed": "#d7e3ff", "surface-container-lowest": "#ffffff", "surface-bright": "#fcf9f3", "tertiary-fixed-dim": "#d9c2b6", "secondary-fixed": "#ffddb7", "surface-variant": "#e5e2dc", "primary-fixed-dim": "#aac7ff", "on-primary-container": "#84a7e6", "surface-container-high": "#ebe8e2", "on-secondary": "#ffffff", "surface-dim": "#dcdad4", "surface-container": "#f0eee8", "secondary-container": "#fdcf9a", "on-tertiary-container": "#b8a297", "on-primary": "#ffffff", "surface-tint": "#3b5e98", "on-error-container": "#93000a", "inverse-primary": "#aac7ff", "on-primary-fixed": "#001b3e", "on-surface-variant": "#434750", "surface-container-highest": "#e5e2dc", "on-tertiary-fixed": "#251912" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin": "1rem", "space-xl": "2.25rem", "space-sm": "0.5rem", "margin-tablet": "1.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "margin-desktop": "2.5rem", "gutter": "1rem", "gutter-desktop": "1.5rem" }, "fontFamily": { "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "700" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-xl-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "800" }], "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "headline-xl": ["40px", { "lineHeight": "48px", "fontWeight": "800" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fcf9f3;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(64,49,41,0.06)]"><div class="h-28 px-margin flex flex-col justify-between py-space-xs"><div class="flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="imresizer-resize-logo-png.jpg" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1Uv3hPmV4rwVwttTtrRDGYFjlETyMTezpK2_SKzwOtxKPHWkn34UzqPRuql1_Wl5z4jpb9op5gkxTx02A4xCbqDMNEOyNKzPD__zQ2OGgNqTctG6rX7gaiM7q2HbxHqtZr3wPmv_ajzdZ7FUyP82-luha2NHgnR-qXB7vZjbdxdKGco79TINHXMqVslhQYoH52LjIyOB8TZp9auzT6W8kFoouoyLETueS8-1Hqtuild4eoA9AnkiqaCPcqlD15zCDN4xrPM6-WwaQ"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-title-md text-title-md text-primary tracking-tight font-bold">eCaf</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Virtuaalitauko</span></div><div class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant truncate max-w-[170px]">Matti M. (UniID Zoom SSO)</span></div></div></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 bg-secondary-fixed/50 px-2.5 py-1 rounded-full text-secondary"><span class="material-symbols-outlined text-[16px]">coffee</span><span class="font-label-sm text-label-sm font-bold text-on-secondary-fixed">11:45</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="flex items-center justify-between px-space-xs pb-1"><h1 class="font-headline-md text-headline-md text-primary font-bold">Aktiviteetit</h1><div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-secondary">schedule</span><span>Taukoa jäljellä</span></div></div></div></header><main class="flex flex-col relative w-full pt-28 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin pb-space-lg gap-space-md">
+<!-- Top Hero Info & Break Countdown Banner -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-28 h-28 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between gap-space-sm relative z-10">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+            Taukopelit &amp; Virkistys 🎲
+          </span>
+<span class="inline-flex items-center gap-1 text-emerald-700 font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
+            32 opiskelijaa mukana
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Pikaisia aivojen herättäjiä ja rentoa puuhaa ennen seuraavan luennon alkua.
+        </p>
+</div>
+</div>
+<!-- Cozy Live Timer Strip -->
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg p-2.5 mt-0.5">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shadow-sm">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Taukoaikaa jäljellä</span>
+<span class="font-label-lg text-label-lg text-primary font-bold tracking-tight" id="countdown-timer">06:40</span>
+</div>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm bg-surface-container-lowest px-2.5 py-1 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[15px]">coffee_maker</span>
+<span>Kuppi kuumana</span>
+</div>
+</div>
+</div>
+<!-- Activity 1: Quick Poll / Päivän nopea polli -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm" id="poll-widget">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">poll</span>
+</div>
+<h2 class="font-title-md text-title-md text-primary font-bold">Päivän nopea polli</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">89 ääntä</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold">
+      Mikä on päivän virallinen opiskelujuoma? ☕
+    </p>
+<!-- Poll Options (Interactive) -->
+<div class="flex flex-col gap-2 mt-1" id="poll-options">
+<!-- Option 1 -->
+<button class="poll-btn relative w-full text-left bg-surface-container-low hover:bg-surface-container rounded-lg p-3 transition-all duration-200 overflow-hidden group" onclick="voteOption(0)">
+<div class="poll-bar absolute left-0 top-0 bottom-0 bg-secondary-fixed/60 transition-all duration-500 rounded-lg" style="width: 48%;"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary group-hover:text-primary-container font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[17px] text-secondary">emoji_food_beverage</span>
+            Suodatinkahvi kauramaidolla
+          </span>
+<span class="font-label-md text-label-md text-primary font-bold">48%</span>
+</div>
+</button>
+<!-- Option 2 -->
+<button class="poll-btn relative w-full text-left bg-surface-container-low hover:bg-surface-container rounded-lg p-3 transition-all duration-200 overflow-hidden group" onclick="voteOption(1)">
+<div class="poll-bar absolute left-0 top-0 bottom-0 bg-secondary-fixed/60 transition-all duration-500 rounded-lg" style="width: 28%;"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary group-hover:text-primary-container font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[17px] text-secondary">local_cafe</span>
+            Musta kahvi (vahva ja nopea)
+          </span>
+<span class="font-label-md text-label-md text-primary font-bold">28%</span>
+</div>
+</button>
+<!-- Option 3 -->
+<button class="poll-btn relative w-full text-left bg-surface-container-low hover:bg-surface-container rounded-lg p-3 transition-all duration-200 overflow-hidden group" onclick="voteOption(2)">
+<div class="poll-bar absolute left-0 top-0 bottom-0 bg-secondary-fixed/60 transition-all duration-500 rounded-lg" style="width: 14%;"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary group-hover:text-primary-container font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[17px] text-secondary">spa</span>
+            Vihreä tai yrttitee
+          </span>
+<span class="font-label-md text-label-md text-primary font-bold">14%</span>
+</div>
+</button>
+<!-- Option 4 -->
+<button class="poll-btn relative w-full text-left bg-surface-container-low hover:bg-surface-container rounded-lg p-3 transition-all duration-200 overflow-hidden group" onclick="voteOption(3)">
+<div class="poll-bar absolute left-0 top-0 bottom-0 bg-secondary-fixed/60 transition-all duration-500 rounded-lg" style="width: 10%;"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary group-hover:text-primary-container font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[17px] text-secondary">bolt</span>
+            Energiajuoma
+          </span>
+<span class="font-label-md text-label-md text-primary font-bold">10%</span>
+</div>
+</button>
+</div>
+<!-- Vote Confirmation toast / status -->
+<div class="hidden flex items-center justify-between bg-primary-fixed text-on-primary-fixed p-2.5 rounded-lg" id="vote-feedback">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">check_circle</span>
+<span class="font-label-sm text-label-sm font-bold">Äänesi on rekisteröity! Kiitos osallistumisesta.</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-primary-fixed-variant">Taukoväki kiittää</span>
+</div>
+</div>
+<!-- Activity 2: 60-Second Stretch / Opiskelijavenyttely -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">self_improvement</span>
+</div>
+<h2 class="font-title-md text-title-md text-primary font-bold">60s Taukotreeni</h2>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm font-semibold">1 min</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      Hartiat rennoksi ja niska kuntoon! Kolme pikaista liikettä näytön äärellä istuvalle.
+    </p>
+<!-- Stretch Step Cards (3 Horizontal Mini Steps) -->
+<div class="grid grid-cols-3 gap-2 mt-1">
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col items-center text-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">sync</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">1. Olkapäät</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-[11px] leading-tight">5x pyöritys taakse rennosti</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col items-center text-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">accessibility_new</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">2. Niska</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-[11px] leading-tight">Leuka rintaan, pidä 10 sekuntia</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col items-center text-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">airline_seat_recline_extra</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">3. Rinta auki</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-[11px] leading-tight">Kädet taakse ja syvä sisäänhengitys</span>
+</div>
+</div>
+<!-- Visual photo inspiration card -->
+<div class="relative rounded-lg overflow-hidden h-24 mt-1 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A warm, atmospheric photo of a university student sitting comfortably with a ceramic coffee mug on a wooden table, smiling softly, with soft morning window light streaming through a cozy Nordic library café, in muted warm earth and cream tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO0xnRDtMXrckgSerV21kt7yxPTpqVhr5kfAI_ANXvYs9JNh8qYXXSXv5w-m_u-jUePMkKAbmcWtzuqmTvfWXox0mfmwcYRA5EF0iXT8knYzXK-3kuQfZme6R6Kmn4tahlzGi16x0jS9rtKMe8syb3nYEHwgqZq7IDdlCMDzGMMbrXoAGNuFwPJpjbIW9odrKvfgAbx-oMX1ikqT8BjQSQHg1D4lQ2oup19oNm2SACo6qiH44IX64D"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/30 to-transparent flex items-end p-2.5">
+<div class="flex items-center justify-between w-full">
+<span class="text-on-primary font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary-fixed">spa</span>
+            Hengitä syvään &amp; rentoudu
+          </span>
+<span class="text-on-primary-container font-label-sm text-label-sm">eCaf Terveys</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Activity 3: Kahvipapu-Trivia (Pikavisa) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm" id="trivia-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">quiz</span>
+</div>
+<h2 class="font-title-md text-title-md text-primary font-bold">Kahvipapu-Trivia</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">+50 pistettä</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3">
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Kysymys 1/3:</span>
+<p class="font-title-md text-title-md text-primary font-bold">
+        Mistä maasta kahvipensas on alun perin peräisin?
+      </p>
+</div>
+<!-- Trivia Choices -->
+<div class="grid grid-cols-2 gap-2 mt-0.5" id="trivia-answers">
+<button class="trivia-btn text-left p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition flex items-center justify-between" onclick="checkTrivia(this, true)">
+<span class="font-label-md text-label-md text-primary font-semibold">Etiopia</span>
+<span class="material-symbols-outlined text-[18px] text-outline opacity-40">radio_button_unchecked</span>
+</button>
+<button class="trivia-btn text-left p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition flex items-center justify-between" onclick="checkTrivia(this, false)">
+<span class="font-label-md text-label-md text-primary font-semibold">Kolumbia</span>
+<span class="material-symbols-outlined text-[18px] text-outline opacity-40">radio_button_unchecked</span>
+</button>
+<button class="trivia-btn text-left p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition flex items-center justify-between" onclick="checkTrivia(this, false)">
+<span class="font-label-md text-label-md text-primary font-semibold">Italia</span>
+<span class="material-symbols-outlined text-[18px] text-outline opacity-40">radio_button_unchecked</span>
+</button>
+<button class="trivia-btn text-left p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition flex items-center justify-between" onclick="checkTrivia(this, false)">
+<span class="font-label-md text-label-md text-primary font-semibold">Brasilia</span>
+<span class="material-symbols-outlined text-[18px] text-outline opacity-40">radio_button_unchecked</span>
+</button>
+</div>
+<!-- Trivia Result Container -->
+<div class="hidden flex flex-col gap-2 p-3 rounded-lg bg-surface-container-low mt-1" id="trivia-result">
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined text-secondary" id="trivia-result-icon">check_circle</span>
+<span class="font-label-md text-label-md" id="trivia-result-text">Oikein! Etiopia (Kaffa) on kahvin synnyinseutu.</span>
+</div>
+<div class="flex items-center justify-between border-t border-surface-container pt-2 text-on-surface-variant font-label-sm text-label-sm">
+<span>Opiskelijoiden kärjessä: <strong>Sanna K. (150p)</strong></span>
+<span class="text-secondary font-bold">Oma sija: #4</span>
+</div>
+</div>
+</div>
+<!-- Activity 4: Virtual Dice & Icebreaker / Jäänmurtaja -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">casino</span>
+</div>
+<h2 class="font-title-md text-title-md text-primary font-bold">Virtuaalinoppa &amp; Jäänmurtaja</h2>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+        Pöytäkeskusteluun
+      </span>
+</div>
+<!-- Icebreaker Quote Bubble -->
+<div class="bg-gradient-to-br from-surface-container-low to-secondary-fixed/20 p-4 rounded-xl flex flex-col gap-2 transition-all duration-300" id="icebreaker-box">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">Kysy pöydässäsi:</span>
+</div>
+<p class="font-title-md text-title-md text-primary font-bold leading-snug min-h-[48px]" id="icebreaker-question">
+        "Mikä sarja tai leffa on vienyt yöunet tällä viikolla?"
+      </p>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm text-[12px]">
+<span class="material-symbols-outlined text-[15px]">tips_and_updates</span>
+<span>Heitä noppaa saadaksesi uuden aiheen ryhmällesi!</span>
+</div>
+</div>
+<!-- Interactive Dice Roll Button -->
+<button class="w-full bg-primary hover:bg-primary-container text-on-primary py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition-all active:scale-[0.98] shadow-sm" id="roll-button" onclick="rollNewQuestion()">
+<span class="material-symbols-outlined text-[20px] transition-transform duration-500" id="dice-icon">casino</span>
+<span class="font-label-lg text-label-lg font-bold">Arvo uusi kysymys 🎲</span>
+</button>
+</div>
+<!-- Mood & Mini Reactions for Break Room -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Miten tauko sujuu?</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lähetä reaktio</span>
+</div>
+<div class="flex items-center justify-around py-1">
+<button class="reaction-btn flex flex-col items-center gap-1 p-2 rounded-xl hover:bg-surface-container-low transition active:scale-90" onclick="sendReaction(this, '☕')">
+<span class="text-2xl">☕</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Kupponen</span>
+</button>
+<button class="reaction-btn flex flex-col items-center gap-1 p-2 rounded-xl hover:bg-surface-container-low transition active:scale-90" onclick="sendReaction(this, '🥐')">
+<span class="text-2xl">🥐</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Pulla</span>
+</button>
+<button class="reaction-btn flex flex-col items-center gap-1 p-2 rounded-xl hover:bg-surface-container-low transition active:scale-90" onclick="sendReaction(this, '🧠')">
+<span class="text-2xl">🧠</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Aivot latautuu</span>
+</button>
+<button class="reaction-btn flex flex-col items-center gap-1 p-2 rounded-xl hover:bg-surface-container-low transition active:scale-90" onclick="sendReaction(this, '⚡')">
+<span class="text-2xl">⚡</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Valmiina luennolle</span>
+</button>
+</div>
+<div class="hidden text-center font-label-sm text-label-sm text-secondary font-bold pt-1" id="reaction-notice">
+      Reaktio lähetetty virtuaalikahvilaan! ✨
+    </div>
+</div>
+</div>
+<script>
+  // Countdown Timer Simulation
+  (function() {
+    var timerEl = document.getElementById('countdown-timer');
+    if (!timerEl) return;
+    var totalSeconds = 400; // 06:40
+    setInterval(function() {
+      if (totalSeconds > 0) {
+        totalSeconds--;
+        var m = Math.floor(totalSeconds / 60);
+        var s = totalSeconds % 60;
+        timerEl.innerText = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+      }
+    }, 1000);
+  })();
+
+  // Poll Voting logic
+  window.voteOption = function(idx) {
+    var feedback = document.getElementById('vote-feedback');
+    if (feedback) {
+      feedback.classList.remove('hidden');
+    }
+    var buttons = document.querySelectorAll('.poll-btn');
+    buttons.forEach(function(b, i) {
+      if (i === idx) {
+        b.classList.add('bg-secondary-fixed/30');
+      }
+      b.disabled = true;
+    });
+  };
+
+  // Trivia Answer checking
+  window.checkTrivia = function(btn, isCorrect) {
+    var resultBox = document.getElementById('trivia-result');
+    var resultText = document.getElementById('trivia-result-text');
+    var resultIcon = document.getElementById('trivia-result-icon');
+    var btns = document.querySelectorAll('.trivia-btn');
+
+    btns.forEach(function(b) {
+      b.disabled = true;
+    });
+
+    if (isCorrect) {
+      btn.classList.add('bg-emerald-100', 'text-emerald-900');
+      resultIcon.innerText = 'check_circle';
+      resultIcon.className = 'material-symbols-outlined text-emerald-600';
+      resultText.innerText = 'Täysin oikein! Etiopia (Kaffa) on kahvin legendaarinen alkukoti.';
+    } else {
+      btn.classList.add('bg-rose-100', 'text-rose-900');
+      resultIcon.innerText = 'cancel';
+      resultIcon.className = 'material-symbols-outlined text-rose-600';
+      resultText.innerText = 'Hups! Oikea vastaus on Etiopia. Saat silti taukopisteitä!';
+    }
+    resultBox.classList.remove('hidden');
+  };
+
+  // Icebreaker Questions Rotation
+  var icebreakers = [
+    '"Mikä sarja tai leffa on vienyt yöunet tällä viikolla?"',
+    '"Jos saisit teleportata minne vain viikonlopuksi, minne lähtisit?"',
+    '"Mikä on paras opiskelusnäkki luentojen aikana?"',
+    '"Mikä on oudoin tai hauskin tapa, jolla heräät aamuisin?"',
+    '"Mikä biisi soi nyt päässäsi ilman lupaa?"',
+    '"Paras vinkki deadline-stressin selättämiseen?"'
+  ];
+
+  var currentIndex = 0;
+  window.rollNewQuestion = function() {
+    var diceIcon = document.getElementById('dice-icon');
+    var questionEl = document.getElementById('icebreaker-question');
+    var box = document.getElementById('icebreaker-box');
+
+    // Spin dice
+    if (diceIcon) {
+      diceIcon.classList.add('rotate-[360deg]');
+      setTimeout(function() {
+        diceIcon.classList.remove('rotate-[360deg]');
+      }, 500);
+    }
+
+    // Bump effect
+    box.classList.add('scale-[0.98]');
+    setTimeout(function() {
+      box.classList.remove('scale-[0.98]');
+      currentIndex = (currentIndex + 1) % icebreakers.length;
+      questionEl.innerText = icebreakers[currentIndex];
+    }, 200);
+  };
+
+  // Mood reaction feedback
+  window.sendReaction = function(btn, emoji) {
+    var notice = document.getElementById('reaction-notice');
+    if (notice) {
+      notice.classList.remove('hidden');
+      notice.innerText = emoji + ' Reaktio jaettu virtuaalipöytään!';
+      setTimeout(function() {
+        notice.classList.add('hidden');
+      }, 2500);
+    }
+  };
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(64,49,41,0.05)]" data-active-classes="text-primary-container font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="kahvila" href="#"><span class="material-symbols-outlined text-[22px]">coffee</span><span class="font-label-sm text-label-sm mt-0.5">Kahvila</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="poyta" href="#"><span class="material-symbols-outlined text-[22px]">forum</span><span class="font-label-sm text-label-sm mt-0.5">Pöytä</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="minipoydat" href="#"><span class="material-symbols-outlined text-[22px]">groups</span><span class="font-label-sm text-label-sm mt-0.5">Minipöydät</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] transition-colors text-primary-container font-bold" data-path="aktiviteetit" href="#"><span class="material-symbols-outlined text-[22px]">extension</span><span class="font-label-sm text-label-sm mt-0.5">Aktiviteetit</span></a></div></nav></body></html>
+
+<!-- eCaf - Minipöydät -->
+<!DOCTYPE html>
+
+<html lang="fi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary": "#002552", "on-secondary-container": "#78572c", "on-error": "#ffffff", "on-secondary-fixed-variant": "#5f4118", "primary-container": "#103b73", "tertiary-fixed": "#f6ded2", "background": "#fcf9f3", "error": "#ba1a1a", "secondary-fixed-dim": "#ebbf8b", "on-secondary-fixed": "#2a1700", "surface": "#fcf9f3", "surface-container-low": "#f6f3ed", "on-tertiary": "#ffffff", "on-background": "#1c1c18", "error-container": "#ffdad6", "on-surface": "#1c1c18", "inverse-surface": "#31312d", "on-primary-fixed-variant": "#20467f", "outline": "#737781", "tertiary": "#31231c", "on-tertiary-fixed-variant": "#54433b", "secondary": "#79582d", "inverse-on-surface": "#f3f0ea", "outline-variant": "#c3c6d1", "tertiary-container": "#483931", "primary-fixed": "#d7e3ff", "surface-container-lowest": "#ffffff", "surface-bright": "#fcf9f3", "tertiary-fixed-dim": "#d9c2b6", "secondary-fixed": "#ffddb7", "surface-variant": "#e5e2dc", "primary-fixed-dim": "#aac7ff", "on-primary-container": "#84a7e6", "surface-container-high": "#ebe8e2", "on-secondary": "#ffffff", "surface-dim": "#dcdad4", "surface-container": "#f0eee8", "secondary-container": "#fdcf9a", "on-tertiary-container": "#b8a297", "on-primary": "#ffffff", "surface-tint": "#3b5e98", "on-error-container": "#93000a", "inverse-primary": "#aac7ff", "on-primary-fixed": "#001b3e", "on-surface-variant": "#434750", "surface-container-highest": "#e5e2dc", "on-tertiary-fixed": "#251912" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin": "1rem", "space-xl": "2.25rem", "space-sm": "0.5rem", "margin-tablet": "1.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "margin-desktop": "2.5rem", "gutter": "1rem", "gutter-desktop": "1.5rem" }, "fontFamily": { "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "700" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-xl-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "800" }], "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "headline-xl": ["40px", { "lineHeight": "48px", "fontWeight": "800" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fcf9f3;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(64,49,41,0.06)]"><div class="h-28 px-margin flex flex-col justify-between py-space-xs"><div class="flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="imresizer-resize-logo-png.jpg" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1Uv3hPmV4rwVwttTtrRDGYFjlETyMTezpK2_SKzwOtxKPHWkn34UzqPRuql1_Wl5z4jpb9op5gkxTx02A4xCbqDMNEOyNKzPD__zQ2OGgNqTctG6rX7gaiM7q2HbxHqtZr3wPmv_ajzdZ7FUyP82-luha2NHgnR-qXB7vZjbdxdKGco79TINHXMqVslhQYoH52LjIyOB8TZp9auzT6W8kFoouoyLETueS8-1Hqtuild4eoA9AnkiqaCPcqlD15zCDN4xrPM6-WwaQ"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-title-md text-title-md text-primary tracking-tight font-bold">eCaf</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Virtuaalitauko</span></div><div class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant truncate max-w-[170px]">Matti M. (UniID Zoom SSO)</span></div></div></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 bg-secondary-fixed/50 px-2.5 py-1 rounded-full text-secondary"><span class="material-symbols-outlined text-[16px]">coffee</span><span class="font-label-sm text-label-sm font-bold text-on-secondary-fixed">11:45</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="flex items-center justify-between px-space-xs pb-1"><h1 class="font-headline-md text-headline-md text-primary font-bold">Minipöydät</h1><div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-secondary">schedule</span><span>Taukoa jäljellä</span></div></div></div></header><main class="flex flex-col relative w-full pt-28 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin pb-space-xl gap-space-lg">
+<!-- Intro & Live Break Timer Banner -->
+<section class="flex flex-col gap-space-sm mt-space-sm">
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-sm text-label-sm">Akateeminen vartti</span>
+</div>
+<div class="flex items-center gap-1.5 bg-primary-container px-3 py-1 rounded-full text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary-fixed">timer</span>
+<span class="font-label-md text-label-md font-bold tracking-wide" id="break-timer-display">07:15</span>
+<span class="font-label-sm text-label-sm opacity-80">jäljellä</span>
+</div>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-extrabold tracking-tight flex items-center gap-2">
+        Kahvilan Minipöydät <span class="text-secondary text-2xl">☕</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+        Pienet 2–4 hengen pöydät rentoon jutteluun Zoom-tauolla. Nosta käsi tai istu vapaaseen tuoliin!
+      </p>
+</div>
+<!-- Quick Audio Mode Selector / Delight Micro-interaction -->
+<div class="bg-surface-container-low rounded-xl p-space-sm shadow-sm flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed/50 flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Saapumistila:</span>
+<span class="font-label-md text-label-md text-primary font-bold truncate" id="current-mode-label">Mikrofoni auki</span>
+</div>
+</div>
+<div class="flex items-center bg-surface-container-highest p-1 rounded-lg shrink-0">
+<button class="px-2.5 py-1 rounded-md font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-sm transition-all flex items-center gap-1" id="btn-mode-mic" onclick="setMode('mic')">
+<span class="material-symbols-outlined text-[15px]">mic</span>
+<span>Puhu</span>
+</button>
+<button class="px-2.5 py-1 rounded-md font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all flex items-center gap-1" id="btn-mode-listen" onclick="setMode('listen')">
+<span class="material-symbols-outlined text-[15px]">headphones</span>
+<span>Kuuntele</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Ambient Photo Vignette (Visual Richness) -->
+<section class="relative w-full rounded-2xl overflow-hidden shadow-sm">
+<div class="w-full h-32 bg-cover bg-center" data-alt="A warm, cozy university coffee break corner with ceramic mugs of steaming filter coffee, soft afternoon daylight streaming through large library windows, fresh cinnamon rolls on a rustic wooden table, peaceful Scandinavian ambiance with creamy tones and deep navy accents" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBurQ43IWZ5dS5ZsYV24ew5JUfH-rlE9S1_IdD1kXvw2exXtX3AUmNwB6Clp5e1iqEfBDpRrK2wk50pE4dk7fygw7ZAcbu8gh9OQHn2hUhs1IpsSbuHcbedVjTdz_3TPB8suJ_L1Skg_jV-UOXuAl62n94EAd05n7ZBTcdAmc2lHjfxw7Kf-Q80q0Cj7Ii_FxKl7w1_BbxwAGrl2ggA9DuqRb9Fwo1l7MfkxCSTCNZrnnzhrqtJgPV3')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/30 to-transparent flex items-end p-space-md">
+<div class="flex items-center justify-between w-full">
+<div class="flex items-center gap-2 text-on-primary">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">local_cafe</span>
+<span class="font-label-md text-label-md">11 opiskelijaa taukokahvilla juuri nyt</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface/20 text-on-primary backdrop-blur-md">4 pöytää</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Minipöydät Cards Grid -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-primary font-bold flex items-center gap-1.5">
+<span>Avoimet taukopöydät</span>
+<span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Max 4 hlö / pöytä</span>
+</div>
+<!-- Table 1: Korvapuustipöytä -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all hover:shadow-md flex flex-col gap-space-sm relative">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-11 h-11 rounded-xl bg-secondary-container/40 flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[24px]">bakery_dining</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-title-md text-title-md text-primary font-bold truncate">Korvapuustipöytä</h4>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">record_voice_over</span>
+<span>Ääni &amp; Chat sallittu</span>
+</div>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed/40 text-on-secondary-fixed font-label-sm text-label-sm font-bold shrink-0">
+          3 / 4 tuolia
+        </span>
+</div>
+<!-- Chairs visual representation -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-2">
+<!-- Matias -->
+<div class="relative group">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-md text-label-md font-bold shadow-sm ring-offset-2">
+              M
+            </div>
+<span class="absolute -bottom-1 -right-1 w-3.5 h-3.5 rounded-full bg-surface-container-lowest flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-emerald-600">mic</span>
+</span>
+</div>
+<!-- Viivi -->
+<div class="relative group">
+<div class="w-9 h-9 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-md text-label-md font-bold shadow-sm">
+              V
+            </div>
+<span class="absolute -bottom-1 -right-1 w-3.5 h-3.5 rounded-full bg-surface-container-lowest flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-secondary">chat_bubble</span>
+</span>
+</div>
+<!-- Olli -->
+<div class="relative group">
+<div class="w-9 h-9 rounded-full bg-tertiary-container text-on-tertiary flex items-center justify-center font-label-md text-label-md font-bold shadow-sm">
+              O
+            </div>
+<span class="absolute -bottom-1 -right-1 w-3.5 h-3.5 rounded-full bg-surface-container-lowest flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-emerald-600">mic</span>
+</span>
+</div>
+<!-- Free Spot (delight pulsed seat) -->
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant/70 animate-pulse">
+<span class="material-symbols-outlined text-[16px]">chair</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">1 paikka vapaana!</span>
+</div>
+<button class="w-full h-12 bg-primary hover:bg-primary-container active:scale-[0.99] text-on-primary rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm transition-all" onclick="joinTable('Korvapuustipöytä')">
+<span class="material-symbols-outlined text-[18px]">event_seat</span>
+<span>Istu vapaaseen tuoliin</span>
+</button>
+</div>
+<!-- Table 2: Hiljainen opiskelukaveri -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all hover:shadow-md flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">headphones</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-title-md text-title-md text-primary font-bold truncate">Hiljainen opiskelukaveri</h4>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">spa</span>
+<span>Vain fiilistely &amp; hiljainen läsnäolo</span>
+</div>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-bold shrink-0">
+          2 / 4 paikkaa
+        </span>
+</div>
+<!-- Chairs visual representation -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-2">
+<!-- Roosa -->
+<div class="w-9 h-9 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-md text-label-md font-bold shadow-sm">
+            R
+          </div>
+<!-- Jere -->
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-md text-label-md font-bold shadow-sm">
+            J
+          </div>
+<!-- Empty seat 1 -->
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant/50">
+<span class="material-symbols-outlined text-[16px]">chair</span>
+</div>
+<!-- Empty seat 2 -->
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant/50">
+<span class="material-symbols-outlined text-[16px]">chair</span>
+</div>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-primary">volume_off</span>
+<span>Mikrofonit mykistetty</span>
+</div>
+</div>
+<button class="w-full h-12 bg-secondary-fixed hover:bg-secondary-fixed-dim active:scale-[0.99] text-on-secondary-fixed rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm transition-all" onclick="joinTable('Hiljainen opiskelukaveri')">
+<span class="material-symbols-outlined text-[18px]">self_improvement</span>
+<span>Liity pöytään</span>
+</button>
+</div>
+<!-- Table 3: Graduahdistuksen purku (FULL) -->
+<div class="bg-surface-container-low/70 rounded-2xl p-space-md shadow-sm flex flex-col gap-space-sm opacity-90">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-11 h-11 rounded-xl bg-surface-container flex items-center justify-center shrink-0 text-on-surface-variant">
+<span class="material-symbols-outlined text-[24px]">laptop_chromebook</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<h4 class="font-title-md text-title-md text-primary font-bold truncate">Graduahdistuksen purku</h4>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-error">lock</span>
+<span>Intensiivinen vertaistukikierros</span>
+</div>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold shrink-0 flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">lock</span>
+<span>TÄYSI (4/4)</span>
+</span>
+</div>
+<!-- Chairs visual representation -->
+<div class="bg-surface-container rounded-xl p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center font-label-md text-label-md font-bold" title="Laura">L</div>
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-md text-label-md font-bold" title="Ville">V</div>
+<div class="w-9 h-9 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-md text-label-md font-bold" title="Santeri">S</div>
+<div class="w-9 h-9 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-label-md text-label-md font-bold" title="Sini">Si</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant italic">Pöytä täynnä</span>
+</div>
+<button class="w-full h-12 bg-surface-container-high text-outline cursor-not-allowed rounded-xl font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5" disabled="">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Pöytä on täysi (Kokeile toista)</span>
+</button>
+</div>
+<!-- Table 4: Parvekekahvit & aurinko -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all hover:shadow-md flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-11 h-11 rounded-xl bg-tertiary-fixed flex items-center justify-center shrink-0 text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[24px]">wb_sunny</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-title-md text-title-md text-primary font-bold truncate">Parvekekahvit &amp; aurinko</h4>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">deck</span>
+<span>Kevyttä rupattelua, luonto &amp; viikonloppu</span>
+</div>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed/40 text-on-secondary-fixed font-label-sm text-label-sm font-bold shrink-0">
+          1 / 4 paikkaa
+        </span>
+</div>
+<!-- Chairs visual representation -->
+<div class="bg-surface-container-low rounded-xl p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-2">
+<!-- Aleksi -->
+<div class="relative group">
+<div class="w-9 h-9 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-md text-label-md font-bold shadow-sm">
+              A
+            </div>
+<span class="absolute -bottom-1 -right-1 w-3.5 h-3.5 rounded-full bg-surface-container-lowest flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-emerald-600">mic</span>
+</span>
+</div>
+<!-- Free seat 1 -->
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant/70 animate-pulse">
+<span class="material-symbols-outlined text-[16px]">chair</span>
+</div>
+<!-- Free seat 2 -->
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant/50">
+<span class="material-symbols-outlined text-[16px]">chair</span>
+</div>
+<!-- Free seat 3 -->
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant/50">
+<span class="material-symbols-outlined text-[16px]">chair</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">3 paikkaa vapaana!</span>
+</div>
+<button class="w-full h-12 bg-primary hover:bg-primary-container active:scale-[0.99] text-on-primary rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm transition-all" onclick="joinTable('Parvekekahvit &amp; aurinko')">
+<span class="material-symbols-outlined text-[18px]">coffee</span>
+<span>Istu kahville</span>
+</button>
+</div>
+</section>
+<!-- Create New Table CTA / Bento Box -->
+<section class="bg-gradient-to-br from-secondary-container/40 via-surface-container-low to-tertiary-fixed/30 rounded-2xl p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-2xl bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-md">
+<span class="material-symbols-outlined text-[24px]">add_circle</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="font-title-md text-title-md text-primary font-bold">Kaipaatko omaa teemaa?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Luo nopea mikropöytä parille kaverille lopputauon ajaksi.</p>
+</div>
+</div>
+<!-- Fast creation form mockup -->
+<div class="flex flex-col gap-space-sm bg-surface-container-lowest/80 backdrop-blur-sm p-space-sm rounded-xl">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Pöydän aihe tai tunnelma</label>
+<div class="flex items-center bg-surface-container-low rounded-lg px-3 py-2">
+<input class="w-full bg-transparent text-primary placeholder:text-outline text-body-sm font-body-sm focus:outline-none" id="new-table-input" placeholder="Esim. Harjoitustyön kyssärit, lemmikkikuulumiset..." type="text"/>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-sm pt-1">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tuoleja:</span>
+<div class="flex items-center gap-1">
+<button class="w-7 h-7 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold flex items-center justify-center" type="button">2</button>
+<button class="w-7 h-7 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-bold flex items-center justify-center" type="button">3</button>
+<button class="w-7 h-7 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-bold flex items-center justify-center" type="button">4</button>
+</div>
+</div>
+<button class="h-10 px-4 bg-primary text-on-primary hover:bg-primary-container rounded-lg font-label-md text-label-md font-bold flex items-center gap-1.5 shadow-sm active:scale-95 transition-all" onclick="createCustomTable()">
+<span class="material-symbols-outlined text-[16px]">chair_alt</span>
+<span>Perusta pöytä</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Community Micro-Delight: Virtual Coffee Cheers -->
+<section class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-secondary-container/60 flex items-center justify-center text-on-secondary-container shrink-0">
+<span class="material-symbols-outlined text-[20px]">celebration</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-primary font-bold">Kupposen kilistys</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Lähetä lämmin virtuaalikilahdus muille taukoilijoille!</span>
+</div>
+</div>
+<button class="w-11 h-11 rounded-full bg-secondary-fixed hover:bg-secondary-fixed-dim text-on-secondary-fixed flex items-center justify-center shrink-0 shadow-sm active:scale-90 transition-transform" id="cheers-btn" onclick="sendCheers()">
+<span class="material-symbols-outlined text-[20px]">local_cafe</span>
+</button>
+</section>
+<!-- Notification Toast (Delight feedback) -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 px-4 py-2.5 rounded-full bg-primary text-on-primary shadow-xl font-label-md text-label-md flex items-center gap-2 opacity-0 pointer-events-none transition-all duration-300 z-50" id="toast">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed" id="toast-icon">check_circle</span>
+<span id="toast-msg">Liityit pöytään!</span>
+</div>
+</div>
+<script>
+  // Countdown Timer Simulation for Coffee Break
+  let secondsLeft = 7 * 60 + 15;
+  const timerDisplay = document.getElementById('break-timer-display');
+
+  if (timerDisplay) {
+    setInterval(() => {
+      if (secondsLeft > 0) {
+        secondsLeft--;
+        const mins = String(Math.floor(secondsLeft / 60)).padStart(2, '0');
+        const secs = String(secondsLeft % 60).padStart(2, '0');
+        timerDisplay.textContent = `${mins}:${secs}`;
+      } else {
+        timerDisplay.textContent = "00:00";
+      }
+    }, 1000);
+  }
+
+  // Audio Mode Switcher
+  function setMode(mode) {
+    const micBtn = document.getElementById('btn-mode-mic');
+    const listenBtn = document.getElementById('btn-mode-listen');
+    const label = document.getElementById('current-mode-label');
+
+    if (mode === 'mic') {
+      micBtn.className = "px-2.5 py-1 rounded-md font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-sm transition-all flex items-center gap-1";
+      listenBtn.className = "px-2.5 py-1 rounded-md font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all flex items-center gap-1";
+      label.textContent = "Mikrofoni auki";
+      showToast("Tila vaihdettu: Mikrofoni käytössä 🎙️", "mic");
+    } else {
+      listenBtn.className = "px-2.5 py-1 rounded-md font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-sm transition-all flex items-center gap-1";
+      micBtn.className = "px-2.5 py-1 rounded-md font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all flex items-center gap-1";
+      label.textContent = "Vain kuuntelu & chat";
+      showToast("Tila vaihdettu: Hiljainen kuuntelu 🎧", "headphones");
+    }
+  }
+
+  // Join table notification
+  function joinTable(tableName) {
+    showToast(`Istuuduit pöytään: ${tableName} ☕`, "coffee");
+  }
+
+  // Create Custom Table
+  function createCustomTable() {
+    const input = document.getElementById('new-table-input');
+    const val = input.value.trim();
+    if (val) {
+      showToast(`Pöytä "${val}" avattu!`, "chair_alt");
+      input.value = "";
+    } else {
+      showToast("Anna pöydälle ensin jokin mukava aihe!", "edit");
+    }
+  }
+
+  // Virtual Cheers Delight
+  function sendCheers() {
+    const btn = document.getElementById('cheers-btn');
+    btn.classList.add('rotate-12');
+    setTimeout(() => btn.classList.remove('rotate-12'), 300);
+    showToast("Kilistys lähetetty koko kahvilaan! ☕✨", "local_cafe");
+  }
+
+  // Toast Helper
+  function showToast(message, iconName = 'check_circle') {
+    const toast = document.getElementById('toast');
+    const msgEl = document.getElementById('toast-msg');
+    const iconEl = document.getElementById('toast-icon');
+
+    msgEl.textContent = message;
+    iconEl.textContent = iconName;
+
+    toast.classList.remove('opacity-0', 'pointer-events-none');
+    toast.classList.add('opacity-100');
+
+    setTimeout(() => {
+      toast.classList.remove('opacity-100');
+      toast.classList.add('opacity-0', 'pointer-events-none');
+    }, 2500);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(64,49,41,0.05)]" data-active-classes="text-primary-container font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="kahvila" href="#"><span class="material-symbols-outlined text-[22px]">coffee</span><span class="font-label-sm text-label-sm mt-0.5">Kahvila</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="poyta" href="#"><span class="material-symbols-outlined text-[22px]">forum</span><span class="font-label-sm text-label-sm mt-0.5">Pöytä</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="minipoydat" href="#"><span class="material-symbols-outlined text-[22px]">groups</span><span class="font-label-sm text-label-sm mt-0.5">Minipöydät</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors" data-path="aktiviteetit" href="#"><span class="material-symbols-outlined text-[22px]">extension</span><span class="font-label-sm text-label-sm mt-0.5">Aktiviteetit</span></a></div></nav></body></html>
+
+<!-- eCaf - Zoom SSO Kirjautuminen -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_blank" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;min-height:100vh;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-variant": "#e5e2dc", "surface-container-lowest": "#ffffff", "secondary": "#79582d", "outline-variant": "#c3c6d1", "surface-container": "#f0eee8", "on-primary-fixed": "#001b3e", "secondary-fixed": "#ffddb7", "on-tertiary": "#ffffff", "tertiary-fixed-dim": "#d9c2b6", "on-primary-fixed-variant": "#20467f", "primary-fixed": "#d7e3ff", "inverse-surface": "#31312d", "primary-container": "#103b73", "surface-container-highest": "#e5e2dc", "surface-dim": "#dcdad4", "on-surface": "#1c1c18", "on-error-container": "#93000a", "secondary-fixed-dim": "#ebbf8b", "on-secondary-container": "#78572c", "inverse-on-surface": "#f3f0ea", "inverse-primary": "#aac7ff", "surface-bright": "#fcf9f3", "background": "#fcf9f3", "primary": "#002552", "on-primary": "#ffffff", "tertiary": "#31231c", "secondary-container": "#fdcf9a", "surface-container-high": "#ebe8e2", "tertiary-container": "#483931", "on-secondary": "#ffffff", "surface-tint": "#3b5e98", "outline": "#737781", "primary-fixed-dim": "#aac7ff", "on-error": "#ffffff", "error-container": "#ffdad6", "surface": "#fcf9f3", "on-tertiary-fixed-variant": "#54433b", "on-primary-container": "#84a7e6", "error": "#ba1a1a", "on-tertiary-fixed": "#251912", "on-secondary-fixed-variant": "#5f4118", "surface-container-low": "#f6f3ed", "on-background": "#1c1c18", "tertiary-fixed": "#f6ded2", "on-surface-variant": "#434750", "on-tertiary-container": "#b8a297", "on-secondary-fixed": "#2a1700" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2.25rem", "gutter": "1rem", "space-md": "1rem", "margin-tablet": "1.5rem", "gutter-desktop": "1.5rem", "margin": "1rem", "space-lg": "1.5rem", "margin-desktop": "2.5rem" }, fontFamily: { "headline-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg": ["30px", { "lineHeight": "38px", "fontWeight": "700" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "label-lg": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "fontWeight": "800" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "700" }], "headline-xl-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "800" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen pt-safe pb-safe selection:bg-secondary-container selection:text-on-secondary-container"><main class="flex-1 flex flex-col relative w-full bg-surface justify-center items-center px-margin"><div class="flex flex-col w-full pb-8">
+<div class="flex flex-col items-center text-center mt-2 mb-6">
+<div class="relative flex flex-col items-center mb-3">
+<div class="w-20 h-20 rounded-full bg-secondary-container/40 p-2 shadow-sm flex items-center justify-center mb-2">
+<img alt="eCaf Logo" class="w-16 h-16 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnjRvbV3Mpfigx9NeHi5VTDzxmw5-nI7VeZGjEpC9GTDRcLnrPzQtbKMjrXq83mUkYiTzF11KzxEarSftVutK3sueEqnfTCFnIEq47xu97fXFTeVQQWAidtc1x_zUJ8Lo5nhTV8c7ploKy7q3d6Fvt9AGjoo-U2a3_pXPN7qF5CSNSVUWtF75WcrNFBTXK3W4VotrcHXoQow3neLUNu70JGyYHM-f1yRGv0PYMHT6w2us8oi4Yyqt9WvZNNo3ghiSBJg">
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-secondary-container text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">local_cafe</span>
+<span class="font-label-sm text-label-sm tracking-wide uppercase">Virtuaalitauko</span>
+</div>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight mb-2">
+      Tervetuloa eCaf-virtuaalitauolle ☕
+    </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm px-2">Rentoa juttuseuraa, taukopelejä ja teemaryhmiä korkeakouluopiskelijoille etäluentojen lomassa.</p>
+</div>
+<div class="w-full bg-surface-container-lowest rounded-xl p-4 shadow-md mb-6 relative overflow-hidden">
+<div class="absolute top-0 left-0 bottom-0 w-1.5 bg-secondary"></div>
+<div class="flex items-center justify-between gap-2 mb-2">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container/30 text-secondary">
+<span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+<span class="font-label-md text-label-md font-semibold text-secondary">Aktiivinen luentotauko tunnistettu</span>
+</div>
+<span class="material-symbols-outlined text-secondary opacity-70">sensors</span>
+</div>
+<h2 class="font-title-md text-title-md text-primary font-bold mb-1 truncate">
+      Johdatus tilastotieteeseen (Klo 11:30–13:00)
+    </h2>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-3 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary">schedule</span>
+<span>Taukoa jäljellä <strong class="text-on-surface font-semibold">14 min</strong></span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary">group</span>
+<span><strong class="text-on-surface font-semibold">48 opiskelijaa</strong> jo linjoilla</span>
+</div>
+</div>
+</div>
+<div class="w-full flex flex-col gap-3 mb-6">
+
+<a href="#{{DATA:SCREEN:SCREEN_10}}" data-nav="{{DATA:SCREEN:SCREEN_10}}" class="w-full bg-primary-container text-on-primary py-3.5 px-4 rounded-xl shadow-md hover:bg-primary transition-all flex items-center justify-between active:scale-[0.99]"><div class="flex items-center gap-3"><div class="w-9 h-9 rounded-lg bg-surface-container-lowest/20 flex items-center justify-center"><span class="material-symbols-outlined text-primary-fixed">school</span></div><div class="text-left"><div class="font-label-lg text-label-lg leading-tight font-bold">Kirjaudu Haka-opiskelijatunnuksilla</div><div class="font-body-sm text-body-sm text-on-primary-container leading-tight">Suomen korkeakoulujen yhteistunnistus</div></div></div><span class="material-symbols-outlined text-primary-fixed">arrow_forward</span></a>
+<div class="bg-surface-container-low rounded-xl p-3.5 flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5">verified_user</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Ei erillistä rekisteröitymistä tai uutta salasanaa. eCaf hakee nimesi ja korkeakoulusi automaattisesti turvallisen Haka-tunnistautumisen kautta.</p>
+</div>
+</div>
+<div class="w-full bg-surface-container-lowest rounded-xl p-4 shadow-sm mb-6">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Asetukset ennen saapumista</span>
+<span class="material-symbols-outlined text-sm text-on-surface-variant">tune</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low p-2.5 rounded-lg mb-4">
+<div class="flex items-center gap-2 overflow-hidden">
+<span class="material-symbols-outlined text-secondary text-base">badge</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold truncate" id="identity-display">
+          Näytä: Sara M. (Helsingin yliopisto)
+        </span>
+</div>
+<button class="font-label-md text-label-md text-secondary hover:underline whitespace-nowrap ml-2" id="edit-identity-btn" type="button">
+        Muokkaa
+      </button>
+</div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-2">
+      Oletusäänitila saavuttaessa:
+    </label>
+<div aria-label="Oletusäänitila" class="grid grid-cols-2 gap-2" role="radiogroup">
+<button aria-checked="true" class="flex flex-col items-center justify-center p-2.5 rounded-xl text-center transition-all bg-secondary-container/40 text-on-secondary-container shadow-sm" id="btn-audio-listen" role="radio" type="button">
+<span class="material-symbols-outlined text-lg mb-1" style="font-variation-settings: 'FILL' 1;">headphones</span>
+<span class="font-label-md text-label-md">Vain kuuntelu</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant opacity-80">(Mikrofoni mykkä)</span>
+</button>
+<button aria-checked="false" class="flex flex-col items-center justify-center p-2.5 rounded-xl text-center transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" id="btn-audio-mic" role="radio" type="button">
+<span class="material-symbols-outlined text-lg mb-1">mic</span>
+<span class="font-label-md text-label-md">Mikrofoni auki</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant opacity-80">(Valmiina jutteluun)</span>
+</button>
+</div>
+</div>
+<div class="mt-auto pt-2 flex flex-col items-center text-center">
+<div class="flex items-center gap-1.5 text-on-surface-variant mb-1">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="font-body-sm text-body-sm">Yhteensopiva: Zoom LTI &amp; Haka Federation</span>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant opacity-75">
+      Tietosuoja ja turvallinen, moderoitu opiskelijatila
+    </div>
+</div>
+</div>
+<script>
+  const listenBtn = document.getElementById('btn-audio-listen');
+  const micBtn = document.getElementById('btn-audio-mic');
+  const identityDisplay = document.getElementById('identity-display');
+  const editIdentityBtn = document.getElementById('edit-identity-btn');
+
+  function setAudioMode(isListening) {
+    if (isListening) {
+      listenBtn.className = "flex flex-col items-center justify-center p-2.5 rounded-xl text-center transition-all bg-secondary-container/40 text-on-secondary-container shadow-sm";
+      listenBtn.setAttribute('aria-checked', 'true');
+      
+      micBtn.className = "flex flex-col items-center justify-center p-2.5 rounded-xl text-center transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high";
+      micBtn.setAttribute('aria-checked', 'false');
+    } else {
+      micBtn.className = "flex flex-col items-center justify-center p-2.5 rounded-xl text-center transition-all bg-secondary-container/40 text-on-secondary-container shadow-sm";
+      micBtn.setAttribute('aria-checked', 'true');
+      
+      listenBtn.className = "flex flex-col items-center justify-center p-2.5 rounded-xl text-center transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high";
+      listenBtn.setAttribute('aria-checked', 'false');
+    }
+  }
+
+  listenBtn.addEventListener('click', () => setAudioMode(true));
+  micBtn.addEventListener('click', () => setAudioMode(false));
+
+  editIdentityBtn.addEventListener('click', () => {
+    const current = identityDisplay.textContent.replace('Näytä: ', '').trim();
+    const updated = prompt('Muokkaa virtuaalitauolla näkyvää nimeä:', current);
+    if (updated && updated.trim().length > 0) {
+      identityDisplay.textContent = 'Näytä: ' + updated.trim();
+    }
+  });
+</script></main>
+
+
+
+</body></html>
