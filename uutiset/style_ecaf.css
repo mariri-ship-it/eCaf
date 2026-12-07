@@ -1,0 +1,45 @@
+:root {
+    --color-primary:rgb(0,121,194);
+    --color-background:rgb(255,255,255);
+    --color-surface:rbg(230,230,230);
+    --color-text:rgb(0,0,0);
+    --color-text-secondary:rgb(255,255,255);
+}
+body {color:var(--color-text);
+    background-color:var(--color-background);
+    font-family: "Roboto", sans-serif;
+}
+#logo {width: 150px; display: block; margin: auto;}
+
+h1 {color:var(--color-primary);text-align: center;
+}
+h2 {text-align: center;}
+
+
+
+.quote {border-left:var(--color-primary) solid 5px;
+padding-left: 20px;
+padding-top: 5px;
+padding-bottom: 5px;}
+.kuva {width: 80%; min-width: 500px; margin:auto ; display: block;}
+.flex_container {display:flex}
+.article-meta {
+display: flex;
+justify-content: space-between; 
+align-items: center; 
+font-size: 12px;
+font-style:italic}
+.meta-group {
+display: flex;
+flex-direction:column; margin:0;  
+}
+.meta-group:last-child {
+text-align: right;}
+.meta-label {
+font-size: 0.875em;}
+.meta-value {
+color:var(--color-primary);
+font-weight: 500;}
+main {padding-bottom: 60px;}
+
+
