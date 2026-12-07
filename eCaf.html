@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eCaf - Kahvila</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Material+Symbols+Outlined:wght@400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #103b73;
+      --primary-soft: #e5edf8;
+      --surface: #fcf9f3;
+      --card: #fff;
+      --text: #0c2240;
+      --muted: #626773;
+      --line: #e7e4de;
+      --gold: #a68051;
+      --gold-soft: #ffedcf;
+      --green: #2d7a52;
+      --shadow: 0 8px 24px #d9ae79;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--surface);
+      color: var(--text);
+      font-family: "Roboto", sans-serif;
+    }
+    button, a { font: inherit; }
+    button { cursor: pointer; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      background: rgba(252, 249, 243, 0.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      width: 38px; height: 38px;
+      display: grid; place-items: center;
+      border-radius: 12px;
+      background: var(--primary);
+      color: white;
+    }
+    .brand-name { color: var(--primary); font-size: 19px; font-weight: 800; }
+    .brand-status {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .top-actions { display: flex; align-items: center; gap: 8px; }
+    .timer {
+      display: flex; align-items: center; gap: 6px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .icon-button {
+      width: 38px; height: 38px;
+      border: 0;
+      border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--primary);
+      color: white;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 24px 104px;
+    }
+    .break-banner {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--card);
+      box-shadow: var(--shadow);
+    }
+    .break-title { display: flex; align-items: center; gap: 10px; }
+    .live-dot {
+      width: 9px; height: 9px;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      background: #35a66f;
+      box-shadow: 0 0 0 4px #dff3e7;
+    }
+    .break-banner h1 { margin: 0; color: var(--primary); font-size: 21px; }
+    .break-banner p { margin: 5px 0 0 19px; color: var(--muted); font-size: 14px; }
+    .people-count { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 13px; white-space: nowrap; }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .section-heading h2 { margin: 0; color: var(--primary); font-size: 22px; }
+    .section-heading p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+    .room-count { color: var(--muted); font-size: 13px; }
+
+    .rooms {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .room {
+      display: grid;
+      grid-template-columns: 48px 1fr auto;
+      align-items: center;
+      gap: 12px;
+      min-height: 112px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--card);
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+    .room:hover {
+      transform: translateY(-2px);
+      border-color: #d5d9df;
+      box-shadow: var(--shadow);
+    }
+    .room-icon {
+      width: 48px; height: 48px;
+      display: grid; place-items: center;
+      border-radius: 14px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .room-icon.gold { background: var(--gold-soft); color: var(--gold); }
+    .room-info { min-width: 0; }
+    .room-title-row { display: flex; align-items: center; gap: 8px; }
+    .room h3 { margin: 0; color: var(--primary); font-size: 15px; }
+    .occupancy {
+      flex: 0 0 auto;
+      padding: 4px 7px;
+      border-radius: 999px;
+      background: #edf6f0;
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .occupancy.busy { background: var(--gold-soft); color: var(--gold); }
+    .room p { margin: 7px 0 0; color: var(--muted); font-size: 13px; }
+    .join {
+      width: 42px; height: 42px;
+      border: 0;
+      border-radius: 12px;
+      display: grid; place-items: center;
+      background: var(--primary);
+      color: white;
+      transition: background 180ms ease, transform 180ms ease;
+    }
+    .join:hover { background: #103b73; }
+    .join:active { transform: scale(0.94); }
+
+    .chat-view[hidden] { display: none; }
+    .chat-panel {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--card);
+      box-shadow: var(--shadow);
+    }
+    .chat-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .back-button {
+      width: 40px; height: 40px;
+      flex: 0 0 auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      display: grid; place-items: center;
+      background: white;
+      color: var(--primary);
+    }
+    .chat-room-icon {
+      width: 44px; height: 44px;
+      flex: 0 0 auto;
+      display: grid; place-items: center;
+      border-radius: 14px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .chat-room-icon.gold { background: var(--gold-soft); color: var(--gold); }
+    .chat-heading { min-width: 0; flex: 1; }
+    .chat-heading h2 { overflow: hidden; margin: 0; color: var(--primary); font-size: 16px; text-overflow: ellipsis; white-space: nowrap; }
+    .chat-heading p { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
+    .chat-presence { display: flex; align-items: center; gap: 6px; color: var(--green); font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .chat-presence .live-dot { width: 7px; height: 7px; box-shadow: none; }
+    .messages {
+      height: min(52vh, 480px);
+      min-height: 280px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 22px;
+      background: #fbfaf7;
+    }
+    .message { display: flex; align-items: flex-end; gap: 9px; max-width: min(82%, 520px); }
+    .message.mine { align-self: flex-end; flex-direction: row-reverse; }
+    .message-avatar {
+      width: 30px; height: 30px;
+      flex: 0 0 auto;
+      display: grid; place-items: center;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .message.mine .message-avatar { background: var(--gold-soft); color: var(--gold); }
+    .message-content { min-width: 0; }
+    .message-meta { display: flex; align-items: baseline; gap: 7px; margin: 0 0 5px 3px; }
+    .message.mine .message-meta { justify-content: flex-end; }
+    .message-meta strong { color: var(--primary); font-size: 12px; }
+    .message-meta time { color: var(--muted); font-size: 10px; }
+    .message-bubble {
+      padding: 10px 13px;
+      border: 1px solid var(--line);
+      border-radius: 14px 14px 14px 4px;
+      background: white;
+      font-size: 13px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+      white-space: pre-wrap;
+    }
+    .message.mine .message-bubble {
+      border-color: var(--primary);
+      border-radius: 14px 14px 4px 14px;
+      background: var(--primary);
+      color: white;
+    }
+    .chat-form {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+      padding: 14px;
+      border-top: 1px solid var(--line);
+      background: white;
+    }
+    .chat-input {
+      width: 100%;
+      min-height: 44px;
+      max-height: 120px;
+      resize: vertical;
+      padding: 11px 13px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+    }
+    .chat-input:focus { outline: 2px solid #9ab2d1; outline-offset: 1px; }
+    .send-button {
+      width: 44px; height: 44px;
+      flex: 0 0 auto;
+      border: 0;
+      border-radius: 13px;
+      display: grid; place-items: center;
+      background: var(--primary);
+      color: white;
+    }
+    .send-button:hover { background: #103b73; }
+    .chat-hint { margin: 0; padding: 0 16px 12px; color: var(--muted); font-size: 11px; }
+
+    .bottom-nav {
+      position: fixed;
+      left: 50%;
+      bottom: 14px;
+      z-index: 20;
+      width: min(560px, calc(100% - 24px));
+      height: 66px;
+      transform: translateX(-50%);
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.96);
+      box-shadow: 0 10px 30px rgba(31, 38, 49, 0.12);
+      backdrop-filter: blur(12px);
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      border: 0;
+      background: transparent;
+      color: #777a80;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .nav-item.active { color: var(--primary); }
+    .material-symbols-outlined { font-size: 22px; }
+
+    @media (max-width: 760px) {
+      .topbar { height: 64px; padding: 0 16px; }
+      main { padding: 18px 16px 96px; }
+      .brand-status { display: none; }
+      .break-banner { grid-template-columns: 1fr; padding: 16px; margin-bottom: 22px; }
+      .people-count { padding-left: 19px; }
+      .section-heading { align-items: start; }
+      .section-heading p { max-width: 260px; }
+      .room-count { display: none; }
+      .rooms { grid-template-columns: 1fr; }
+      .room { min-height: 104px; }
+      .messages { height: min(55vh, 460px); padding: 16px 12px; }
+      .message { max-width: 90%; }
+      .chat-presence { font-size: 0; }
+      .chat-presence .live-dot { width: 9px; height: 9px; }
+    }
+
+    @media (max-width: 430px) {
+      .timer span:last-child { display: none; }
+      .room { grid-template-columns: 44px 1fr 38px; padding: 13px; }
+      .room-icon { width: 44px; height: 44px; }
+      .room-title-row { align-items: start; flex-direction: column; gap: 5px; }
+      .room h3 { font-size: 14px; }
+      .join { width: 38px; height: 38px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <span class="material-symbols-outlined">coffee_maker</span>
+      </div>
+      <div>
+        <div class="brand-name">eCaf</div>
+        <span class="brand-status">Virtuaalitauko</span>
+      </div>
+    </div>
+    <div class="top-actions">
+      <div class="timer" aria-label="12 minuuttia taukoa jäljellä">
+        <span class="material-symbols-outlined" style="font-size:17px">schedule</span>
+        <span>12 min</span>
+      </div>
+      <button class="icon-button" type="button" aria-label="Asetukset" title="Asetukset">
+        <span class="material-symbols-outlined">tune</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="break-banner" aria-labelledby="break-title">
+      <div>
+        <div class="break-title">
+          <span class="live-dot" aria-hidden="true"></span>
+          <h1 id="break-title">Luentotauko käynnissä</h1>
+        </div>
+        <p>Johdanto digitaalisin palveluihin</p>
+      </div>
+      <div class="people-count">
+        <span class="material-symbols-outlined" style="font-size:18px">groups</span>
+        48 osallistujaa
+      </div>
+    </section>
+
+    <section id="rooms-view" aria-labelledby="rooms-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="rooms-title">Valitse kahvipöytä</h2>
+          <p>Juttele muiden opiskelijoiden kanssa tauon ajan.</p>
+        </div>
+        <span class="room-count">8 pöytää</span>
+      </div>
+
+      <div class="rooms">
+        <article class="room">
+          <div class="room-icon"><span class="material-symbols-outlined">menu_book</span></div>
+          <div class="room-info">
+            <div class="room-title-row"><h3>Opiskelu &amp; tenttipaniikki</h3><span class="occupancy">16/20</span></div>
+            <p>Tsemppiä loppurutistukseen ja esseevinkit</p>
+          </div>
+          <button class="join" type="button" aria-label="Liity pöytään Opiskelu ja tenttipaniikki"><span class="material-symbols-outlined">arrow_forward</span></button>
+        </article>
+
+        <article class="room">
+          <div class="room-icon gold"><span class="material-symbols-outlined">self_improvement</span></div>
+          <div class="room-info">
+            <div class="room-title-row"><h3>Hyvinvointi &amp; palautuminen</h3><span class="occupancy">8/20</span></div>
+            <p>Rentoutushetki ja kahvikuppi</p>
+          </div>
+          <button class="join" type="button" aria-label="Liity pöytään Hyvinvointi ja palautuminen"><span class="material-symbols-outlined">arrow_forward</span></button>
+        </article>
+
+        <article class="room">
+          <div class="room-icon gold"><span class="material-symbols-outlined">sports_esports</span></div>
+          <div class="room-info">
+            <div class="room-title-row"><h3>Pelaaminen &amp; esports</h3><span class="occupancy busy">19/20</span></div>
+            <p>Steam, Nintendo &amp; viikonloppupelit</p>
+          </div>
+          <button class="join" type="button" aria-label="Liity pöytään Pelaaminen ja esports"><span class="material-symbols-outlined">arrow_forward</span></button>
+        </article>
+
+        <article class="room">
+          <div class="room-icon"><span class="material-symbols-outlined">directions_run</span></div>
+          <div class="room-info">
+            <div class="room-title-row"><h3>Urheilu &amp; ulkoilu</h3><span class="occupancy">6/20</span></div>
+            <p>Kevätlenkit ja kuntosalitreenit</p>
+          </div>
+          <button class="join" type="button" aria-label="Liity pöytään Urheilu ja ulkoilu"><span class="material-symbols-outlined">arrow_forward</span></button>
+        </article>
+
+        <article class="room">
+          <div class="room-icon gold"><span class="material-symbols-outlined">chat</span></div>
+          <div class="room-info">
+            <div class="room-title-row"><h3>Vapaa aihe &amp; hengailu</h3><span class="occupancy busy">18/20</span></div>
+            <p>Yleistä jutustelua ja kuulumisten vaihtoa</p>
+          </div>
+          <button class="join" type="button" aria-label="Liity pöytään Vapaa aihe ja hengailu"><span class="material-symbols-outlined">arrow_forward</span></button>
+        </article>
+
+        <article class="room">
+          <div class="room-icon"><span class="material-symbols-outlined">school</span></div>
+          <div class="room-info">
+            <div class="room-title-row"><h3>Tuutorointi &amp; opintoneuvonta</h3><span class="occupancy">4/20</span></div>
+            <p>Kysy kokeneemmilta opiskelijoilta vinkkejä</p>
+          </div>
+          <button class="join" type="button" aria-label="Liity pöytään Tuutorointi ja opintoneuvonta"><span class="material-symbols-outlined">arrow_forward</span></button>
+        </article>
+
+        <article class="room">
+          <div class="room-icon gold"><span class="material-symbols-outlined">movie</span></div>
+          <div class="room-info">
+            <div class="room-title-row"><h3>Kulttuuri, leffat &amp; sarjat</h3><span class="occupancy">11/20</span></div>
+            <p>Viikon leffa- ja kirjasuositukset</p>
+          </div>
+          <button class="join" type="button" aria-label="Liity pöytään Kulttuuri, leffat ja sarjat"><span class="material-symbols-outlined">arrow_forward</span></button>
+        </article>
+
+        <article class="room">
+          <div class="room-icon gold"><span class="material-symbols-outlined">family_restroom</span></div>
+          <div class="room-info">
+            <div class="room-title-row"><h3>Perhe &amp; arjen pyöritys</h3><span class="occupancy">5/20</span></div>
+            <p>Opiskelu ja perhe-elämän tasapaino</p>
+          </div>
+          <button class="join" type="button" aria-label="Liity pöytään Perhe ja arjen pyöritys"><span class="material-symbols-outlined">arrow_forward</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="chat-view" id="chat-view" aria-labelledby="chat-title" hidden>
+      <div class="section-heading">
+        <div>
+          <h2 id="chat-title">Pöydän keskustelu</h2>
+          <p>Vaihda ajatuksia muiden kanssa tässä aiheessa.</p>
+        </div>
+      </div>
+      <div class="chat-panel">
+        <header class="chat-header">
+          <button class="back-button" id="back-to-rooms" type="button" aria-label="Takaisin pöytiin" title="Takaisin pöytiin">
+            <span class="material-symbols-outlined">arrow_back</span>
+          </button>
+          <div class="chat-room-icon" id="chat-room-icon" aria-hidden="true">
+            <span class="material-symbols-outlined"></span>
+          </div>
+          <div class="chat-heading">
+           
+            <p id="chat-room-description"></p>
+          </div>
+          <div class="chat-presence" aria-label="Pöytä on aktiivinen">
+            <span class="live-dot" aria-hidden="true"></span>
+            Keskustelu käynnissä
+          </div>
+        </header>
+        <div class="messages" id="messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+        <form class="chat-form" id="chat-form">
+          <textarea class="chat-input" id="chat-input" rows="1" maxlength="1000" placeholder="Kirjoita viesti..." aria-label="Kirjoita viesti" required></textarea>
+          <button class="send-button" type="submit" aria-label="Lähetä viesti" title="Lähetä viesti">
+            <span class="material-symbols-outlined">send</span>
+          </button>
+        </form>
+        <p class="chat-hint">Demoversio: viestit näkyvät vain tässä selainistunnossa · Enter lähettää, Shift + Enter tekee rivinvaihdon</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Päänavigaatio">
+    <a class="nav-item active" href="#cafe" aria-current="page"><span class="material-symbols-outlined">local_cafe</span><span>Kahvila</span></a>
+    <a class="nav-item" href="#table"><span class="material-symbols-outlined">forum</span><span>Pöytä</span></a>
+  </nav>
+
+  <script>
+    const roomsView = document.getElementById("rooms-view");
+    const chatView = document.getElementById("chat-view");
+    const chatRoomName = document.getElementById("chat-room-name");
+    const chatRoomDescription = document.getElementById("chat-room-description");
+    const chatRoomIcon = document.getElementById("chat-room-icon");
+    const messagesElement = document.getElementById("messages");
+    const chatInput = document.getElementById("chat-input");
+    const roomMessages = new Map();
+    let activeRoom = null;
+
+    const sampleMessages = {
+      "Opiskelu & tenttipaniikki": [
+        { name: "Aino", text: "Onko joku ehtinyt katsoa huomisen tentin harjoitustehtäviä?" },
+        { name: "Leo", text: "Joo! Tehtävät 3 ja 5 auttoi eniten hahmottamaan aiheen." }
+      ],
+      "Hyvinvointi & palautuminen": [
+        { name: "Mira", text: "Mikä on teidän paras tapa palautua pitkän opiskelupäivän jälkeen?" },
+        { name: "Oskari", text: "Lyhyt kävely ilman kuulokkeita tekee yllättävän hyvää." }
+      ],
+      "Pelaaminen & esports": [
+        { name: "Jesse", text: "Mitä pelejä teillä on tällä viikolla pelivuorossa?" },
+        { name: "Veera", text: "Pitäisi löytää jotain rentoa co-op-pelattavaa!" }
+      ],
+      "Urheilu & ulkoilu": [
+        { name: "Noora", text: "Onko joku löytänyt hyviä lenkkireittejä kampuksen läheltä?" },
+        { name: "Eeli", text: "Rantareitti on kiva ja siellä on nyt jo aika sulaa." }
+      ],
+      "Vapaa aihe & hengailu": [
+        { name: "Samu", text: "Miten teidän viikko on lähtenyt käyntiin?" },
+        { name: "Iida", text: "Kahvi auttaa ainakin tähän iltapäivään." }
+      ],
+      "Tuutorointi & opintoneuvonta": [
+        { name: "Ella", text: "Mistä löydän tiedon ensi periodin ilmoittautumisesta?" },
+        { name: "Mikko", text: "Opintopalveluiden sivulla on periodikohtainen aikataulu." }
+      ],
+      "Kulttuuri, leffat & sarjat": [
+        { name: "Ada", text: "Kaipaan hyvää sarjasuositusta viikonlopuksi." },
+        { name: "Niko", text: "Aloitin yhden uuden scifisarjan, voin laittaa nimen kohta!" }
+      ],
+      "Perhe & arjen pyöritys": [
+        { name: "Sara", text: "Miten sovitatte ryhmätyöt perheen aikatauluihin?" },
+        { name: "Joonas", text: "Yhteinen kalenteri auttaa meillä tosi paljon." }
+      ]
+    };
+
+    function renderMessages(roomName) {
+      messagesElement.replaceChildren();
+      const messages = roomMessages.get(roomName) || [];
+      messages.forEach((message) => {
+        const row = document.createElement("article");
+        row.className = "message" + (message.mine ? " mine" : "");
+
+        const avatar = document.createElement("span");
+        avatar.className = "message-avatar";
+        avatar.setAttribute("aria-hidden", "true");
+        avatar.textContent = message.name.slice(0, 1).toLocaleUpperCase("fi");
+
+        const content = document.createElement("div");
+        content.className = "message-content";
+        const meta = document.createElement("div");
+        meta.className = "message-meta";
+        const name = document.createElement("strong");
+        name.textContent = message.name;
+        const time = document.createElement("time");
+        time.dateTime = message.dateTime;
+        time.textContent = message.time;
+        meta.append(name, time);
+
+        const bubble = document.createElement("div");
+        bubble.className = "message-bubble";
+        bubble.textContent = message.text;
+        content.append(meta, bubble);
+        row.append(avatar, content);
+        messagesElement.append(row);
+      });
+      messagesElement.scrollTop = messagesElement.scrollHeight;
+    }
+
+    document.querySelectorAll(".join").forEach((button) => {
+      button.addEventListener("click", () => {
+        const room = button.closest(".room");
+        const roomName = room.querySelector("h3").textContent;
+        const roomIcon = room.querySelector(".room-icon");
+        activeRoom = roomName;
+        if (!roomMessages.has(roomName)) {
+          roomMessages.set(roomName, (sampleMessages[roomName] || []).map((message) => {
+            const now = new Date();
+            return {
+              ...message,
+              time: now.toLocaleTimeString("fi-FI", { hour: "2-digit", minute: "2-digit" }),
+              dateTime: now.toISOString()
+            };
+          }));
+        }
+        chatRoomName.textContent = roomName;
+        chatRoomDescription.textContent = room.querySelector(".room-info > p").textContent;
+        chatRoomIcon.className = "chat-room-icon" + (roomIcon.classList.contains("gold") ? " gold" : "");
+        chatRoomIcon.querySelector("span").textContent = roomIcon.querySelector("span").textContent;
+        document.getElementById("chat-title").textContent = roomName;
+        renderMessages(roomName);
+        roomsView.hidden = true;
+        chatView.hidden = false;
+        document.querySelectorAll(".nav-item").forEach((navItem) => {
+          navItem.classList.remove("active");
+          navItem.removeAttribute("aria-current");
+        });
+        const tableNav = document.querySelector('.nav-item[href="#table"]');
+        tableNav.classList.add("active");
+        tableNav.setAttribute("aria-current", "page");
+        chatInput.focus();
+      });
+    });
+
+    function showRooms() {
+      chatView.hidden = true;
+      roomsView.hidden = false;
+      document.querySelectorAll(".nav-item").forEach((navItem) => {
+        navItem.classList.remove("active");
+        navItem.removeAttribute("aria-current");
+      });
+      const cafeNav = document.querySelector('.nav-item[href="#cafe"]');
+      cafeNav.classList.add("active");
+      cafeNav.setAttribute("aria-current", "page");
+    }
+
+    document.getElementById("back-to-rooms").addEventListener("click", showRooms);
+
+    document.getElementById("chat-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const text = chatInput.value.trim();
+      if (!text || !activeRoom) return;
+      const now = new Date();
+      roomMessages.get(activeRoom).push({
+        name: "Sinä",
+        text,
+        mine: true,
+        time: now.toLocaleTimeString("fi-FI", { hour: "2-digit", minute: "2-digit" }),
+        dateTime: now.toISOString()
+      });
+      renderMessages(activeRoom);
+      chatInput.value = "";
+      chatInput.focus();
+    });
+
+    chatInput.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" && !event.shiftKey) {
+        event.preventDefault();
+        document.getElementById("chat-form").requestSubmit();
+      }
+    });
+
+    document.querySelectorAll(".nav-item").forEach((item) => {
+      item.addEventListener("click", (event) => {
+        event.preventDefault();
+        if (item.getAttribute("href") === "#cafe") {
+          showRooms();
+          return;
+        }
+        if (item.getAttribute("href") === "#table") {
+          if (activeRoom) {
+            roomsView.hidden = true;
+            chatView.hidden = false;
+          }
+          return;
+        }
+        document.querySelectorAll(".nav-item").forEach((navItem) => {
+          navItem.classList.remove("active");
+          navItem.removeAttribute("aria-current");
+        });
+        item.classList.add("active");
+        item.setAttribute("aria-current", "page");
+      });
+    });
+  </script>
+</body>
+</html>
